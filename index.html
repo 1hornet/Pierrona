@@ -1,0 +1,1878 @@
+```html
+<!DOCTYPE html>
+<html lang="ja" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>真面目な人ほど、溶けていく。｜静岡市発〜派遣型メンズエステ店 Pierrona（ぴえろな）</title>
+  <meta name="description" content="※当店は風俗店ではございません。静岡市発〜派遣型メンズエステ店です（ホテル限定）。Pierrona（ぴえろな）。">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Zen Maru Gothic & Noto Sans JP -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              black: '#000000',
+              surface: '#0B0B0F',
+              card: '#121218',
+              cardHover: '#1A1924',
+              pink: '#FF1E8E',
+              pinkDeep: '#D60F72',
+              pinkSoft: 'rgba(255, 30, 142, 0.14)',
+              pinkBorder: 'rgba(255, 30, 142, 0.30)',
+              white: '#FFFFFF',
+              silver: '#D4D4D8',
+              muted: '#8E8E9A',
+              line: '#06C755',
+            }
+          },
+          fontFamily: {
+            maru: ['"Zen Maru Gothic"', '"Noto Sans JP"', 'sans-serif'],
+            sans: ['"Noto Sans JP"', '"Zen Maru Gothic"', 'sans-serif'],
+            en: ['"Montserrat"', 'sans-serif'],
+          },
+          boxShadow: {
+            pinkGlow: '0 10px 32px -8px rgba(0, 0, 0, 0.95), 0 0 24px -6px rgba(255, 30, 142, 0.25)',
+            header: '0 4px 24px rgba(0, 0, 0, 0.92)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #000000;
+      color: #FFFFFF;
+      font-family: 'Noto Sans JP', 'Zen Maru Gothic', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+      letter-spacing: 0.02em;
+      overflow-x: hidden;
+    }
+
+    .noir-shell {
+      background: radial-gradient(circle at 50% 0%, rgba(255, 30, 142, 0.09) 0%, #000000 35%, #000000 100%);
+    }
+
+    /* 3×3 スクエアアイコンタイル：完全正方形 aspect-square */
+    .square-menu-tile {
+      aspect-ratio: 1 / 1;
+      width: 100%;
+      background: linear-gradient(165deg, #16151E 0%, #0D0D12 100%);
+      border: 1px solid rgba(255, 30, 142, 0.30);
+      border-radius: 18px;
+      box-shadow: 0 8px 20px -4px rgba(0, 0, 0, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+      transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+      cursor: pointer;
+    }
+
+    .square-menu-tile:hover {
+      transform: translateY(-2px);
+      background: linear-gradient(165deg, #1F1A29 0%, #121218 100%);
+      border-color: rgba(255, 30, 142, 0.75);
+      box-shadow: 0 12px 26px -4px rgba(0, 0, 0, 0.95), 0 0 20px -4px rgba(255, 30, 142, 0.35);
+    }
+
+    .square-menu-tile:active {
+      transform: scale(0.96);
+    }
+
+    /* 4スート繊細区切り */
+    .suit-hairline {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+    }
+    .suit-hairline::before,
+    .suit-hairline::after {
+      content: "";
+      height: 1px;
+      width: 44px;
+      background: linear-gradient(90deg, transparent, rgba(255, 30, 142, 0.65), transparent);
+    }
+  </style>
+</head>
+<body class="bg-brand-black text-brand-white antialiased selection:bg-brand-pink selection:text-white">
+
+  <div class="noir-shell max-w-[480px] mx-auto min-h-screen border-x border-brand-pinkBorder shadow-2xl relative pb-24 text-center overflow-x-hidden">
+
+    <!-- =================================================================
+         1. 最上部固定ヘッダー（健全宣言バー ＋ ブランドヘッダー）
+         ================================================================= -->
+    <div class="sticky top-0 z-40 shadow-header">
+      <!-- 健全宣言バー -->
+      <div class="bg-brand-black border-b border-brand-pinkBorder/70 py-1.5 px-3 text-center">
+        <p class="text-[10.5px] sm:text-[11px] font-bold tracking-[0.04em] text-brand-pink leading-snug">
+          ※当店は風俗店ではございません。<br>
+          静岡市発〜派遣型メンズエステ店です。
+        </p>
+      </div>
+
+      <!-- ブランドヘッダー -->
+      <header class="bg-brand-black/95 backdrop-blur-md border-b border-brand-pinkBorder px-3.5 py-2">
+        <div class="grid grid-cols-[44px_1fr_44px] items-center">
+          <!-- 左：トランプスートモチーフ -->
+          <div class="flex items-center justify-center gap-1 text-[11px] select-none" aria-hidden="true">
+            <span class="text-white/80">♠</span>
+            <span class="text-brand-pink">♥</span>
+          </div>
+
+          <!-- 中央：コンパクト公式ロゴ（うさぎピエロ忠実再現） -->
+          <a href="#" class="flex items-center justify-center gap-2 text-center group">
+            <div class="w-9 h-9 rounded-full bg-brand-black border border-brand-pinkBorder overflow-hidden shrink-0 flex items-center justify-center">
+              <svg class="w-8 h-8 block" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="60" cy="60" r="58" fill="#000000"/>
+                <!-- 左耳 -->
+                <path d="M47 56 C39 36, 40 16, 48 15 C55 15, 57 34, 55 54 Z" fill="#FFFFFF" stroke="#18181B" stroke-width="3" stroke-linejoin="round"/>
+                <path d="M48 50 C44 36, 44 23, 48.5 22 C52 22, 53 35, 51.5 50 Z" fill="#FF1E8E"/>
+                <!-- 右耳 -->
+                <path d="M65 54 C63 34, 65 15, 72 15 C80 16, 81 36, 73 56 Z" fill="#FFFFFF" stroke="#18181B" stroke-width="3" stroke-linejoin="round"/>
+                <path d="M68.5 50 C67 35, 68 22, 71.5 22 C76 23, 76 36, 72 50 Z" fill="#FF1E8E"/>
+                <!-- ピエロ帽 -->
+                <path d="M61 44 L71 26 L80 41 Z" fill="#FF1E8E" stroke="#18181B" stroke-width="2.5" stroke-linejoin="round"/>
+                <path d="M74 44 L92 36 L82 51 Z" fill="#121218" stroke="#18181B" stroke-width="2.5" stroke-linejoin="round"/>
+                <path d="M60 44 Q72 47 84 53" stroke="#FF1E8E" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="71" cy="24" r="2.8" fill="#FF1E8E"/>
+                <circle cx="94" cy="35" r="2.8" fill="#FF1E8E"/>
+                <!-- 顔輪郭 -->
+                <path d="M43 62 C41 52, 49 47, 60 47 C71 47, 79 52, 77 62 C81 68, 77 80, 60 81 C43 80, 39 68, 43 62 Z" fill="#FFFFFF" stroke="#18181B" stroke-width="3" stroke-linejoin="round"/>
+                <!-- 目・涙 -->
+                <ellipse cx="52" cy="63" rx="2.4" ry="3.2" fill="#18181B"/>
+                <circle cx="51.2" cy="62" r="0.9" fill="#FFFFFF"/>
+                <ellipse cx="68" cy="63" rx="2.4" ry="3.2" fill="#18181B"/>
+                <circle cx="67.2" cy="62" r="0.9" fill="#FFFFFF"/>
+                <path d="M72 68 C72 68, 74.5 72, 74.5 73.8 C74.5 75.2, 73.4 76.2, 72 76.2 C70.6 76.2, 69.5 75.2, 69.5 73.8 C69.5 72, 72 68, 72 68 Z" fill="#18181B"/>
+                <!-- 鼻・口 -->
+                <path d="M57.5 69.5 Q60 68.5 62.5 69.5 L60 72 Z" fill="#FF1E8E"/>
+                <path d="M55 74 Q57.5 76.5 60 73.5 Q62.5 76.5 65 74" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+                <!-- フリル襟 -->
+                <path d="M34 86 Q47 93 60 88 Q73 93 86 86 L83 79 L37 79 Z" fill="#FF1E8E" stroke="#18181B" stroke-width="2.2" stroke-linejoin="round"/>
+                <path d="M38 76 C33 79, 32 86, 36 88 C40 90, 44 87, 46 85 C49 89, 54 91, 57 87 C59 90, 61 90, 63 87 C66 91, 71 89, 74 85 C76 87, 80 90, 84 88 C88 86, 87 79, 82 76 Z" fill="#FFFFFF" stroke="#18181B" stroke-width="2.5" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="flex flex-col items-start text-left">
+              <div class="font-en text-[16px] font-bold tracking-[0.14em] text-white leading-none">
+                PI<span class="text-brand-pink">E</span>R<span class="text-brand-pink">R</span>ON<span class="text-brand-pink">A</span>
+              </div>
+              <div class="flex items-center gap-1.5 mt-1">
+                <span class="font-maru text-[10.5px] font-bold text-white tracking-widest leading-none">ぴえろな</span>
+                <span class="text-[8.5px] text-brand-pink font-en tracking-wider leading-none">SHIZUOKA</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- 右：ハンバーガーメニュー -->
+          <button type="button" data-action="drawer-open" aria-label="メニューを開く" class="flex flex-col items-center justify-center text-white hover:text-brand-pink transition-colors py-1 cursor-pointer">
+            <svg class="w-4 h-4 mb-0.5 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="4" y1="6" x2="20" y2="6"/>
+              <line x1="4" y1="12" x2="20" y2="12"/>
+              <line x1="4" y1="18" x2="20" y2="18"/>
+            </svg>
+            <span class="text-[9px] font-bold tracking-tight font-en pointer-events-none">MENU</span>
+          </button>
+        </div>
+      </header>
+    </div>
+
+    <!-- =================================================================
+         2. ヒーローセクション
+         ================================================================= -->
+    <section class="px-4 pt-4 pb-1 text-center space-y-4">
+      <!-- 公式ロゴステージ（純黒背景・うさぎピエロ公式ロゴ忠実再現） -->
+      <div class="bg-brand-black rounded-[24px] border border-brand-pinkBorder shadow-pinkGlow px-4 py-6 relative overflow-hidden flex flex-col items-center justify-center">
+        <div class="w-full max-w-[300px] mx-auto bg-brand-black flex flex-col items-center justify-center select-none">
+          <svg class="w-[260px] sm:w-[280px] h-auto block mx-auto" viewBox="0 0 320 310" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="PIERRONA ぴえろな SHIZUOKA MEN'S ESTHETIC 公式ロゴ">
+            <rect width="320" height="310" fill="#000000"/>
+
+            <!-- うさぎ×ピエロ 公式エンブレム -->
+            <g transform="translate(-20, 4)">
+              <!-- 左耳 -->
+              <path d="M148 112 C132 68, 134 24, 150 22 C165 20, 171 64, 166 108 Z" fill="#FFFFFF" stroke="#18181B" stroke-width="5" stroke-linejoin="round"/>
+              <path d="M150 102 C140 70, 141 37, 151 35 C160 34, 162 68, 158 102 Z" fill="#FF1E8E"/>
+              <!-- 右耳 -->
+              <path d="M194 108 C189 64, 195 20, 210 22 C226 24, 228 68, 212 112 Z" fill="#FFFFFF" stroke="#18181B" stroke-width="5" stroke-linejoin="round"/>
+              <path d="M202 102 C198 68, 200 34, 209 35 C219 37, 220 70, 210 102 Z" fill="#FF1E8E"/>
+              <!-- 2トーンピエロ帽 -->
+              <path d="M188 86 L207 49 L225 79 Z" fill="#FF1E8E" stroke="#18181B" stroke-width="4" stroke-linejoin="round"/>
+              <path d="M214 87 L253 69 L232 103 Z" fill="#121218" stroke="#18181B" stroke-width="4" stroke-linejoin="round"/>
+              <path d="M184 88 Q211 93 236 106" stroke="#FF1E8E" stroke-width="7.5" stroke-linecap="round"/>
+              <circle cx="207" cy="45" r="5" fill="#FF1E8E" stroke="#18181B" stroke-width="2"/>
+              <circle cx="256" cy="67" r="5" fill="#FF1E8E" stroke="#18181B" stroke-width="2"/>
+              <!-- フリル襟（下段ピンクフリル） -->
+              <path d="M123 184 Q136 196 149 188 Q164 200 180 191 Q196 200 211 188 Q224 196 237 184 L232 170 L128 170 Z" fill="#FF1E8E" stroke="#18181B" stroke-width="4" stroke-linejoin="round"/>
+              <!-- フリル襟（上段白フリル＆ピンクストライプ） -->
+              <path d="M132 156 C120 163, 118 178, 127 184 C135 189, 144 183, 149 178 C154 187, 166 191, 174 182 C178 188, 182 188, 186 182 C194 191, 206 187, 211 178 C216 183, 225 189, 233 184 C242 178, 240 163, 228 156 Z" fill="#FFFFFF" stroke="#18181B" stroke-width="4.5" stroke-linejoin="round"/>
+              <path d="M153 165 L149 178 M169 167 L174 182 M191 167 L186 182 M207 165 L211 178" stroke="#FF1E8E" stroke-width="3" stroke-linecap="round"/>
+              <!-- 顔輪郭 -->
+              <path d="M143 128 C140 107, 158 95, 180 95 C202 95, 220 107, 217 128 C226 140, 218 166, 180 167 C142 166, 134 140, 143 128 Z" fill="#FFFFFF" stroke="#18181B" stroke-width="5" stroke-linejoin="round"/>
+              <!-- 左目＆ハイライト -->
+              <ellipse cx="163" cy="130" rx="5" ry="6.5" fill="#18181B"/>
+              <circle cx="161.2" cy="127.5" r="2" fill="#FFFFFF"/>
+              <!-- 右目＆ハイライト -->
+              <ellipse cx="197" cy="130" rx="5" ry="6.5" fill="#18181B"/>
+              <circle cx="195.2" cy="127.5" r="2" fill="#FFFFFF"/>
+              <!-- 左頬のピエロ涙マーク -->
+              <path d="M206 141 C206 141, 211 149, 211 152.5 C211 155.3, 208.8 157.5, 206 157.5 C203.2 157.5, 201 155.3, 201 152.5 C201 149, 206 141, 206 141 Z" fill="#18181B"/>
+              <!-- ピンクの鼻 -->
+              <path d="M174.5 143.5 Q180 141.5 185.5 143.5 L180 149 Z" fill="#FF1E8E"/>
+              <!-- 口 -->
+              <path d="M169 152.5 Q174.5 157.5 180 151.5 Q185.5 157.5 191 152.5" stroke="#18181B" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+            </g>
+
+            <!-- PIERRONA タイポグラフィ -->
+            <g transform="translate(0, 218)">
+              <!-- P -->
+              <path d="M36 22 V2 H47 C52 2 55 4.8 55 9 C55 13.2 52 16 47 16 H39.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <!-- I -->
+              <line x1="68" y1="2" x2="68" y2="22" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+              <!-- E -->
+              <path d="M97 2 H83 V22 H97" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <line x1="83" y1="12" x2="94" y2="12" stroke="#FF1E8E" stroke-width="3.2" stroke-linecap="round"/>
+              <!-- R (1) -->
+              <path d="M111 22 V2 H122 C127 2 130 4.8 130 9 C130 13.2 127 16 122 16 H114.5 M123 16 L130 22" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="118.5" cy="21" r="2.3" fill="#FF1E8E"/>
+              <!-- R (2) -->
+              <path d="M144 22 V2 H155 C160 2 163 4.8 163 9 C163 13.2 160 16 155 16 H147.5 M156 16 L163 22" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="151.5" cy="21" r="2.3" fill="#FF1E8E"/>
+              <!-- O -->
+              <circle cx="188" cy="12" r="10.2" stroke="#FFFFFF" stroke-width="3.2"/>
+              <!-- N -->
+              <path d="M214 22 V2 L231 22 V2" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <!-- A -->
+              <path d="M246 22 L256 2 L266 22" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <polygon points="256,14 252,21 260,21" fill="#FF1E8E"/>
+            </g>
+
+            <!-- ぴえろな -->
+            <text x="160" y="268" text-anchor="middle" fill="#FFFFFF" font-family="'Zen Maru Gothic', sans-serif" font-size="16.5" font-weight="700" letter-spacing="0.22em">ぴえろな</text>
+
+            <!-- SHIZUOKA MEN'S ESTHETIC -->
+            <text x="160" y="292" text-anchor="middle" fill="#FFFFFF" font-family="'Montserrat', sans-serif" font-size="10.5" font-weight="500" letter-spacing="0.16em">SHIZUOKA MEN'S ESTHETIC</text>
+          </svg>
+        </div>
+      </div>
+
+      <!-- キャッチコピー・サブコピー・リード文カード -->
+      <div class="bg-brand-card rounded-[22px] border border-brand-pinkBorder shadow-pinkGlow px-4 py-6 overflow-hidden">
+        <p class="text-[11px] font-bold text-brand-pink tracking-wider mb-1.5">
+          静岡市発〜派遣型メンズエステ店（ホテル限定）
+        </p>
+
+        <h1 class="font-maru text-[25px] sm:text-[28px] font-black text-white tracking-[0.08em] leading-[1.45]">
+          真面目な人ほど、<br>
+          <span class="text-brand-pink">溶けていく。</span>
+        </h1>
+
+        <div class="suit-hairline my-4 text-[11px] tracking-[0.42em] pl-[0.42em]" aria-hidden="true">
+          <span class="text-white">♠</span>
+          <span class="text-brand-pink">♥</span>
+          <span class="text-brand-pink">♦</span>
+          <span class="text-white">♣</span>
+        </div>
+
+        <!-- リード文（改行位置を厳守・中央揃え・12px〜13px / 行間2.1） -->
+        <div class="text-brand-silver text-[12px] sm:text-[13px] font-normal leading-[2.1] mx-auto space-y-4 text-center">
+          <p>
+            毎日おつかれさまです！<br>
+            そろそろ、自分を甘やかす言い訳が<br>
+            必要じゃありませんか？
+          </p>
+          <p>
+            Pierrona（ぴえろな）では、<br>
+            セラピスト一人ひとりが考案した<br>
+            「オリジナルOP」をご用意。
+          </p>
+          <p class="font-maru font-bold text-white text-[12.5px] sm:text-[13.5px]">
+            頑張らない才能も、たまには発揮しましょう。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         3. 3×3の9スクエアアイコングリッド（ビジネス最適導線順・すべて同サイズの完全正方形）
+            1段目：① 本日の出勤 / ② 料金 / ③ ぴえろなの世界観
+            2段目：④ オリジナルOP / ⑤ ぴえろな通信 / ⑥ クチコミ
+            3段目：⑦ 初めての方 / ⑧ クーポン / ⑨ ご予約
+         ================================================================= -->
+    <main class="px-4 pt-3.5 space-y-8 text-center">
+      <section aria-label="クイックメニュー">
+        <div class="grid grid-cols-3 gap-2.5">
+          <!-- 1. 本日の出勤 -->
+          <button type="button" data-action="scroll" data-target="schedule" class="square-menu-tile relative flex flex-col items-center justify-center p-2 text-center group">
+            <span class="absolute top-2 left-2.5 font-en text-[10px] text-white/50 pointer-events-none" aria-hidden="true">♠</span>
+            <div class="w-11 h-11 rounded-full bg-brand-pinkSoft border border-brand-pink/40 flex items-center justify-center mb-2 group-hover:bg-brand-pink transition-colors pointer-events-none">
+              <svg class="w-[24px] h-[24px] text-brand-pink group-hover:text-white transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="3" ry="3"/>
+                <line x1="16" y1="2" x2="16" y2="6"/>
+                <line x1="8" y1="2" x2="8" y2="6"/>
+                <line x1="3" y1="10" x2="21" y2="10"/>
+                <path d="M9 16l2 2 4-4"/>
+              </svg>
+            </div>
+            <span class="font-maru text-[11px] font-bold text-white tracking-tight leading-none whitespace-nowrap pointer-events-none">
+              本日の出勤
+            </span>
+          </button>
+
+          <!-- 2. 料金 -->
+          <button type="button" data-action="scroll" data-target="pricing" class="square-menu-tile relative flex flex-col items-center justify-center p-2 text-center group">
+            <span class="absolute top-2 left-2.5 font-en text-[10px] text-brand-pink pointer-events-none" aria-hidden="true">♦</span>
+            <div class="w-11 h-11 rounded-full bg-brand-pinkSoft border border-brand-pink/40 flex items-center justify-center mb-2 group-hover:bg-brand-pink transition-colors pointer-events-none">
+              <svg class="w-[24px] h-[24px] text-brand-pink group-hover:text-white transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M9 7l3 5 3-5"/>
+                <line x1="12" y1="12" x2="12" y2="18"/>
+                <line x1="8.5" y1="12.5" x2="15.5" y2="12.5"/>
+                <line x1="8.5" y1="15.5" x2="15.5" y2="15.5"/>
+              </svg>
+            </div>
+            <span class="font-maru text-[11px] font-bold text-white tracking-tight leading-none whitespace-nowrap pointer-events-none">
+              料金
+            </span>
+          </button>
+
+          <!-- 3. ぴえろなの世界観 -->
+          <button type="button" data-action="scroll" data-target="concept" class="square-menu-tile relative flex flex-col items-center justify-center p-2 text-center group">
+            <span class="absolute top-2 left-2.5 font-en text-[10px] text-brand-pink pointer-events-none" aria-hidden="true">♦</span>
+            <div class="w-11 h-11 rounded-full bg-brand-pinkSoft border border-brand-pink/40 flex items-center justify-center mb-2 group-hover:bg-brand-pink transition-colors pointer-events-none">
+              <svg class="w-[24px] h-[24px] text-brand-pink group-hover:text-white transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 6c0-1.1.9-2 2-2h12a2 2 0 0 1 2 2v5c0 4.8-3.6 8.8-8 9.8-4.4-1-8-5-8-9.8V6z"/>
+                <circle cx="9" cy="10.5" r="1.2"/>
+                <circle cx="15" cy="10.5" r="1.2"/>
+                <path d="M9.5 15c1.5 1.3 3.5 1.3 5 0"/>
+              </svg>
+            </div>
+            <span class="font-maru text-[10px] font-bold text-white tracking-tighter leading-none whitespace-nowrap pointer-events-none">
+              ぴえろなの世界観
+            </span>
+          </button>
+
+          <!-- 4. オリジナルOP -->
+          <button type="button" data-action="modal" data-target="options" class="square-menu-tile relative flex flex-col items-center justify-center p-2 text-center group">
+            <span class="absolute top-2 left-2.5 font-en text-[10px] text-brand-pink pointer-events-none" aria-hidden="true">♥</span>
+            <div class="w-11 h-11 rounded-full bg-brand-pinkSoft border border-brand-pink/40 flex items-center justify-center mb-2 group-hover:bg-brand-pink transition-colors pointer-events-none">
+              <svg class="w-[24px] h-[24px] text-brand-pink group-hover:text-white transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 12 20 22 4 22 4 12"/>
+                <rect x="2" y="7" width="20" height="5" rx="1"/>
+                <line x1="12" y1="22" x2="12" y2="7"/>
+                <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/>
+                <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/>
+              </svg>
+            </div>
+            <span class="font-maru text-[10.5px] font-bold text-white tracking-tight leading-none whitespace-nowrap pointer-events-none">
+              オリジナルOP
+            </span>
+          </button>
+
+          <!-- 5. ぴえろな通信（トップページの #news セクションへスクロール） -->
+          <button type="button" data-action="scroll" data-target="news" class="square-menu-tile relative flex flex-col items-center justify-center p-2 text-center group">
+            <span class="absolute top-2 left-2.5 font-en text-[10px] text-brand-pink pointer-events-none" aria-hidden="true">♥</span>
+            <div class="w-11 h-11 rounded-full bg-brand-pinkSoft border border-brand-pink/40 flex items-center justify-center mb-2 group-hover:bg-brand-pink transition-colors pointer-events-none">
+              <svg class="w-[24px] h-[24px] text-brand-pink group-hover:text-white transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+                <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+                <circle cx="18" cy="5" r="2.5" fill="currentColor" stroke="none"/>
+              </svg>
+            </div>
+            <span class="font-maru text-[10.5px] font-bold text-white tracking-tight leading-none whitespace-nowrap pointer-events-none">
+              ぴえろな通信
+            </span>
+          </button>
+
+          <!-- 6. クチコミ -->
+          <button type="button" data-action="modal" data-target="reviews" class="square-menu-tile relative flex flex-col items-center justify-center p-2 text-center group">
+            <span class="absolute top-2 left-2.5 font-en text-[10px] text-white/50 pointer-events-none" aria-hidden="true">♣</span>
+            <div class="w-11 h-11 rounded-full bg-brand-pinkSoft border border-brand-pink/40 flex items-center justify-center mb-2 group-hover:bg-brand-pink transition-colors pointer-events-none">
+              <svg class="w-[24px] h-[24px] text-brand-pink group-hover:text-white transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.4A8.5 8.5 0 1 1 21 12z"/>
+                <polygon points="12 7.5 13.3 10.2 16.2 10.6 14.1 12.6 14.6 15.5 12 14.1 9.4 15.5 9.9 12.6 7.8 10.6 10.7 10.2 12 7.5"/>
+              </svg>
+            </div>
+            <span class="font-maru text-[11px] font-bold text-white tracking-tight leading-none whitespace-nowrap pointer-events-none">
+              クチコミ
+            </span>
+          </button>
+
+          <!-- 7. 初めての方 -->
+          <button type="button" data-action="scroll" data-target="guide" class="square-menu-tile relative flex flex-col items-center justify-center p-2 text-center group">
+            <span class="absolute top-2 left-2.5 font-en text-[10px] text-white/50 pointer-events-none" aria-hidden="true">♠</span>
+            <div class="w-11 h-11 rounded-full bg-brand-pinkSoft border border-brand-pink/40 flex items-center justify-center mb-2 group-hover:bg-brand-pink transition-colors pointer-events-none">
+              <svg class="w-[24px] h-[24px] text-brand-pink group-hover:text-white transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/>
+                <path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/>
+              </svg>
+            </div>
+            <span class="font-maru text-[11px] font-bold text-white tracking-tight leading-none whitespace-nowrap pointer-events-none">
+              初めての方
+            </span>
+          </button>
+
+          <!-- 8. クーポン（金額折り込みなしのシンプル表記） -->
+          <button type="button" data-action="modal" data-target="coupon" class="square-menu-tile relative flex flex-col items-center justify-center p-2 text-center group">
+            <span class="absolute top-2 left-2.5 font-en text-[10px] text-brand-pink pointer-events-none" aria-hidden="true">♥</span>
+            <div class="w-11 h-11 rounded-full bg-brand-pinkSoft border border-brand-pink/40 flex items-center justify-center mb-2 group-hover:bg-brand-pink transition-colors pointer-events-none">
+              <svg class="w-[24px] h-[24px] text-brand-pink group-hover:text-white transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 9a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v1a2 2 0 0 0 0 4v1a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-1a2 2 0 0 0 0-4V9z"/>
+                <line x1="12" y1="8" x2="12" y2="10"/>
+                <line x1="12" y1="14" x2="12" y2="16"/>
+              </svg>
+            </div>
+            <span class="font-maru text-[11px] font-bold text-white tracking-tight leading-none whitespace-nowrap pointer-events-none">
+              クーポン
+            </span>
+          </button>
+
+          <!-- 9. ご予約（タップでお電話予約・公式LINE予約の選択モーダルを開く） -->
+          <button type="button" data-action="modal" data-target="reserveChoice" class="square-menu-tile relative flex flex-col items-center justify-center p-2 text-center group">
+            <span class="absolute top-2 left-2.5 font-en text-[10px] text-brand-pink pointer-events-none" aria-hidden="true">♥</span>
+            <div class="w-11 h-11 rounded-full bg-brand-pinkSoft border border-brand-pink/40 flex items-center justify-center mb-2 group-hover:bg-brand-pink transition-colors pointer-events-none">
+              <svg class="w-[24px] h-[24px] text-brand-pink group-hover:text-white transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                <path d="M9 12l2 2 4-4"/>
+              </svg>
+            </div>
+            <span class="font-maru text-[11px] font-bold text-white tracking-tight leading-none whitespace-nowrap pointer-events-none">
+              ご予約
+            </span>
+          </button>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           4. ぴえろなの世界観（#concept：トップページの最初にブランド魅力を訴求）
+           ================================================================= -->
+      <section id="concept" class="scroll-mt-24 space-y-3.5 text-center">
+        <div>
+          <span class="font-en text-[11px] font-bold tracking-[0.28em] text-brand-pink uppercase block">
+            CONCEPT &amp; WORLDVIEW
+          </span>
+          <h2 class="font-maru text-lg font-bold text-white tracking-wider mt-0.5">
+            ぴえろなの世界観
+          </h2>
+          <div class="suit-hairline mt-2 text-[10px] tracking-[0.38em] pl-[0.38em]" aria-hidden="true">
+            <span class="text-white">♣</span>
+            <span class="text-brand-pink">♥</span>
+          </div>
+        </div>
+
+        <div class="bg-brand-card rounded-[22px] border border-brand-pinkBorder shadow-pinkGlow px-4 py-6 space-y-5 text-center overflow-hidden">
+          <div class="text-brand-silver text-[12px] sm:text-[13px] font-normal leading-[2.1] mx-auto space-y-4 text-center">
+            <p>
+              人間、仮面のひとつやふたつ<br>
+              持っていて当然です。
+            </p>
+            <p>
+              仕事の顔、よそ行きの顔、<br>
+              何も考えていないように見せる顔。
+            </p>
+            <p>
+              笑いたくなくても笑ったり、<br>
+              平気じゃなくても平気なふりをしたり。
+            </p>
+            <p class="font-maru font-bold text-brand-pink text-[12.5px] sm:text-[13.5px]">
+              気づけば毎日、誰もが<br>
+              人生という舞台のピエロ。
+            </p>
+            <p>
+              人間、なかなか忙しい生き物です！
+            </p>
+            <p class="font-maru font-bold text-white text-[12.5px] sm:text-[13.5px]">
+              たまにはそんな日常から、<br>
+              ちょっと寄り道してみませんか…？
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           5. 本日の出勤セラピスト（#schedule）
+           ================================================================= -->
+      <section id="schedule" class="scroll-mt-24 space-y-3.5 text-center">
+        <div>
+          <span class="font-en text-[11px] font-bold tracking-[0.28em] text-brand-pink uppercase block">
+            TODAY'S SCHEDULE
+          </span>
+          <h2 class="font-maru text-lg font-bold text-white tracking-wider mt-0.5">
+            本日の出勤セラピスト
+          </h2>
+          <div class="suit-hairline mt-2 text-[10px] tracking-[0.38em] pl-[0.38em]" aria-hidden="true">
+            <span class="text-brand-pink">♥</span>
+            <span class="text-white">♦</span>
+          </div>
+          <p class="text-[11px] text-brand-muted mt-1.5">
+            本日ご案内可能なセラピストと、考案「オリジナルOP」
+          </p>
+        </div>
+
+        <div id="todayTherapistList" class="space-y-3.5">
+          <!-- JSで描画（未設定時は「近日公開」カードを表示） -->
+        </div>
+      </section>
+
+      <!-- =================================================================
+           6. 料金システム＆交通費・エリア（#pricing）
+           ================================================================= -->
+      <section id="pricing" class="scroll-mt-24 space-y-3.5 text-center">
+        <div>
+          <span class="font-en text-[11px] font-bold tracking-[0.28em] text-brand-pink uppercase block">
+            COURSE &amp; PRICING
+          </span>
+          <h2 class="font-maru text-lg font-bold text-white tracking-wider mt-0.5">
+            料金システム＆交通費・エリア
+          </h2>
+          <div class="suit-hairline mt-2 text-[10px] tracking-[0.38em] pl-[0.38em]" aria-hidden="true">
+            <span class="text-brand-pink">♦</span>
+            <span class="text-white">♠</span>
+          </div>
+          <p class="text-[11px] text-brand-muted mt-1.5">
+            すべてのコースに「オリジナルOP」が含まれております
+          </p>
+        </div>
+
+        <div class="bg-brand-card rounded-[22px] border border-brand-pinkBorder shadow-pinkGlow p-4 sm:p-5 space-y-3.5 text-center">
+          <!-- 基本コース -->
+          <div class="space-y-2.5">
+            <!-- 90分コース -->
+            <div class="rounded-2xl bg-brand-pinkSoft border border-brand-pink p-4 flex flex-col items-center justify-center relative">
+              <span class="px-2.5 py-0.5 rounded-full bg-brand-pink text-white text-[9.5px] font-bold tracking-wider mb-1">
+                ♥ 人気 No.1
+              </span>
+              <p class="font-maru text-base font-bold text-white">90分コース</p>
+              <p class="font-en text-2xl font-bold text-brand-pink my-1">19,000<span class="text-sm font-sans font-bold ml-0.5">円</span></p>
+              <span class="px-3 py-0.5 rounded-full bg-brand-black/80 border border-brand-pink/50 text-[10.5px] font-bold text-white">
+                オリジナルOP 1つ
+              </span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2.5">
+              <!-- 120分コース -->
+              <div class="rounded-2xl bg-brand-surface border border-brand-pinkBorder p-3.5 flex flex-col items-center justify-center">
+                <span class="font-en text-[10px] font-semibold text-brand-muted tracking-widest">STANDARD</span>
+                <p class="font-maru text-sm font-bold text-white mt-0.5">120分コース</p>
+                <p class="font-en text-xl font-bold text-brand-pink my-1">24,000<span class="text-xs font-sans font-bold ml-0.5">円</span></p>
+                <span class="px-2.5 py-1 rounded-full bg-brand-card border border-white/10 text-[10px] text-brand-silver">
+                  オリジナルOP 2つ
+                </span>
+              </div>
+
+              <!-- 150分コース（2行表記：「オリジナルOP 3つ」／「フルコース」） -->
+              <div class="rounded-2xl bg-brand-surface border border-brand-pinkBorder p-3.5 flex flex-col items-center justify-center">
+                <span class="font-en text-[10px] font-semibold text-brand-muted tracking-widest">LUXURY</span>
+                <p class="font-maru text-sm font-bold text-white mt-0.5">150分コース</p>
+                <p class="font-en text-xl font-bold text-brand-pink my-1">29,000<span class="text-xs font-sans font-bold ml-0.5">円</span></p>
+                <span class="px-2.5 py-1 rounded-xl bg-brand-card border border-brand-pink/40 text-[10px] text-white font-bold leading-snug">
+                  オリジナルOP 3つ<br>
+                  <span class="text-brand-pink">フルコース</span>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 延長・指名料 -->
+          <div class="grid grid-cols-2 gap-2.5 text-center">
+            <div class="rounded-2xl bg-brand-surface border border-brand-pinkBorder p-3 flex flex-col items-center justify-center">
+              <p class="text-[10.5px] font-bold text-brand-pink">延長料金</p>
+              <p class="font-maru text-sm font-bold text-white mt-1">30分 <span class="font-en text-brand-pink">6,000</span>円</p>
+            </div>
+
+            <div class="rounded-2xl bg-brand-surface border border-brand-pinkBorder p-3 flex flex-col items-center justify-center">
+              <p class="text-[10.5px] font-bold text-brand-pink">指名料</p>
+              <p class="font-maru text-sm font-bold text-white mt-1">本指名 <span class="font-en text-brand-pink">1,000</span>円</p>
+            </div>
+          </div>
+
+          <!-- エリア別交通費 -->
+          <div class="rounded-2xl bg-brand-surface border border-brand-pinkBorder p-4 text-center space-y-2">
+            <p class="font-maru text-xs font-bold text-brand-pink tracking-widest">
+              — エリア別交通費 —
+            </p>
+            <p class="text-[10.5px] text-brand-muted">
+              ※静岡市発・ホテル限定派遣（ご自宅への派遣は不可／別途ホテル代）
+            </p>
+            <div class="divide-y divide-brand-pinkBorder/40 text-xs">
+              <div class="py-1.5">
+                <p class="text-brand-silver text-[11px]">静岡駅・東静岡・静岡インター・大浜エリア</p>
+                <p class="font-en font-bold text-white text-sm mt-0.5">1,000円</p>
+              </div>
+              <div class="py-1.5">
+                <p class="text-brand-silver text-[11px]">丸子・用宗・久能・慈悲尾エリア</p>
+                <p class="font-en font-bold text-white text-sm mt-0.5">2,000円</p>
+              </div>
+              <div class="pt-1.5">
+                <p class="text-brand-silver text-[11px]">清水・焼津・富士エリア</p>
+                <p class="font-en font-bold text-white text-sm mt-0.5">3,000円〜</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- クーポン案内ボタン（金額折り込みなし） -->
+          <button type="button" data-action="modal" data-target="coupon" class="w-full rounded-2xl bg-brand-surface hover:bg-brand-cardHover border border-dashed border-brand-pink/70 p-3 text-center transition-colors group cursor-pointer">
+            <p class="text-[10px] font-bold text-brand-pink tracking-widest pointer-events-none">♥ 公式LINE会員登録特典 ♥</p>
+            <p class="font-maru text-xs font-bold text-white mt-0.5 group-hover:text-brand-pink transition-colors pointer-events-none">
+              公式LINE登録で限定クーポン配布中 ›
+            </p>
+          </button>
+
+          <div class="grid grid-cols-2 gap-2 pt-0.5">
+            <button type="button" data-action="modal" data-target="phone" class="rounded-full bg-brand-surface hover:bg-brand-cardHover border border-brand-pinkBorder text-white font-maru font-bold text-xs py-3 transition-colors cursor-pointer">
+              お電話予約
+            </button>
+            <button type="button" data-action="modal" data-target="linebooking" class="rounded-full bg-brand-pink hover:bg-brand-pinkDeep text-white font-maru font-bold text-xs py-3 shadow-xs transition-colors cursor-pointer">
+              公式LINE予約
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           7. ぴえろな通信（#news：キャンペーン・写メ日記をトップページでそのまま閲覧）
+           ================================================================= -->
+      <section id="news" class="scroll-mt-24 space-y-3.5 text-center">
+        <div>
+          <span class="font-en text-[11px] font-bold tracking-[0.28em] text-brand-pink uppercase block">
+            PIERRONA JOURNAL
+          </span>
+          <h2 class="font-maru text-lg font-bold text-white tracking-wider mt-0.5">
+            ぴえろな通信
+          </h2>
+          <div class="suit-hairline mt-2 text-[10px] tracking-[0.38em] pl-[0.38em]" aria-hidden="true">
+            <span class="text-brand-pink">♥</span>
+            <span class="text-white">♣</span>
+          </div>
+          <p class="text-[11px] text-brand-muted mt-1.5">
+            開催中のキャンペーンやセラピストの写メ日記をお届けします
+          </p>
+        </div>
+
+        <div class="bg-brand-card rounded-[22px] border border-brand-pinkBorder shadow-pinkGlow p-4 sm:p-5 space-y-3.5 text-center">
+          <!-- カテゴリー切り替えタブ -->
+          <div id="newsFilterBar" class="grid grid-cols-3 gap-1.5 bg-brand-black p-1 rounded-full border border-brand-pinkBorder">
+            <button type="button" data-action="news-filter" data-filter="all" class="news-tab-btn rounded-full py-1.5 text-[11px] font-maru font-bold bg-brand-pink text-white transition-colors cursor-pointer">
+              すべて
+            </button>
+            <button type="button" data-action="news-filter" data-filter="campaign" class="news-tab-btn rounded-full py-1.5 text-[11px] font-maru font-bold text-brand-silver hover:text-white transition-colors cursor-pointer">
+              キャンペーン
+            </button>
+            <button type="button" data-action="news-filter" data-filter="diary" class="news-tab-btn rounded-full py-1.5 text-[11px] font-maru font-bold text-brand-silver hover:text-white transition-colors cursor-pointer">
+              写メ日記
+            </button>
+          </div>
+
+          <!-- ぴえろな通信カード一覧（JSで描画） -->
+          <div id="newsPostList" class="space-y-3 text-center">
+            <!-- JSで描画 -->
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           8. 初めての方へ（ご利用の流れ 3STEP）（#guide）
+           ================================================================= -->
+      <section id="guide" class="scroll-mt-24 space-y-3.5 text-center">
+        <div>
+          <span class="font-en text-[11px] font-bold tracking-[0.28em] text-brand-pink uppercase block">
+            FIRST TIME GUIDE
+          </span>
+          <h2 class="font-maru text-lg font-bold text-white tracking-wider mt-0.5">
+            初めての方へ・ご利用の流れ
+          </h2>
+          <div class="suit-hairline mt-2 text-[10px] tracking-[0.38em] pl-[0.38em]" aria-hidden="true">
+            <span class="text-brand-pink">♥</span>
+            <span class="text-white">♠</span>
+          </div>
+        </div>
+
+        <div class="bg-brand-card rounded-[22px] border border-brand-pinkBorder shadow-pinkGlow px-4 py-5 space-y-2.5 text-center">
+          <div class="rounded-2xl bg-brand-surface border border-brand-pinkBorder p-3.5">
+            <span class="font-en text-[10px] font-bold tracking-widest text-brand-pink">STEP 01</span>
+            <p class="font-maru text-xs font-bold text-white mt-0.5">お電話または公式LINEでご予約</p>
+            <p class="text-[11px] text-brand-muted mt-1 leading-relaxed">
+              ご希望日時・ホテルエリアをお知らせください。<br>
+              交通費を含めた合計料金をご案内いたします。
+            </p>
+          </div>
+
+          <div class="rounded-2xl bg-brand-surface border border-brand-pinkBorder p-3.5">
+            <span class="font-en text-[10px] font-bold tracking-widest text-brand-pink">STEP 02</span>
+            <p class="font-maru text-xs font-bold text-white mt-0.5">ホテルでお待ちください</p>
+            <p class="text-[11px] text-brand-muted mt-1 leading-relaxed">
+              ホテルチェックイン後、<br>
+              お部屋番号をお知らせください。
+            </p>
+          </div>
+
+          <div class="rounded-2xl bg-brand-surface border border-brand-pinkBorder p-3.5">
+            <span class="font-en text-[10px] font-bold tracking-widest text-brand-pink">STEP 03</span>
+            <p class="font-maru text-xs font-bold text-white mt-0.5">至福のリラクゼーションタイム</p>
+            <p class="text-[11px] text-brand-muted mt-1 leading-relaxed">
+              セラピスト到着後、<br>
+              日常の仮面を外してゆっくりとお寛ぎください。
+            </p>
+          </div>
+
+          <div class="pt-1.5">
+            <button type="button" data-action="modal" data-target="terms" class="rounded-full bg-brand-surface hover:bg-brand-cardHover border border-brand-pinkBorder px-4 py-2 text-[11px] font-bold text-brand-silver hover:text-brand-pink transition-colors cursor-pointer">
+              ご利用規約を確認する（クリックで開く） ›
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           9. フッター
+           ================================================================= -->
+      <footer class="pt-2 pb-4 text-center text-[11px] text-brand-muted space-y-3">
+        <div class="bg-brand-black rounded-[22px] border border-brand-pinkBorder shadow-pinkGlow px-5 py-6 text-center space-y-2.5">
+          <p class="font-en text-base font-bold tracking-[0.18em] text-white">
+            PI<span class="text-brand-pink">E</span>R<span class="text-brand-pink">R</span>ON<span class="text-brand-pink">A</span>
+          </p>
+          <p class="font-maru text-xs font-bold text-white">
+            Pierrona（ぴえろな）｜静岡市発〜派遣型メンズエステ店
+          </p>
+          <p class="text-[11px] text-brand-silver">
+            営業時間：12:00〜翌3:00（ホテル限定派遣）
+          </p>
+          <p class="text-[10px] text-brand-muted leading-relaxed">
+            ※当店は風俗店ではございません。静岡市発〜派遣型メンズエステ店であり、医療行為・性的サービスは一切行っておりません。
+          </p>
+          <div class="pt-1 flex items-center justify-center gap-4">
+            <button type="button" data-action="modal" data-target="terms" class="text-[10.5px] text-brand-silver hover:text-brand-pink underline underline-offset-4 cursor-pointer">
+              ご利用規約・注意事項
+            </button>
+            <button type="button" data-action="modal" data-target="recruit" class="text-[10.5px] text-brand-silver hover:text-brand-pink underline underline-offset-4 cursor-pointer">
+              セラピスト募集
+            </button>
+          </div>
+          <p class="text-[10px] text-brand-pink pt-0.5 font-en">
+            &copy; 2026 PIERRONA SHIZUOKA
+          </p>
+        </div>
+      </footer>
+    </main>
+
+    <!-- =================================================================
+         10. 下部固定アクションバー（お電話予約 / 公式LINE予約 の2本立て）
+         ================================================================= -->
+    <nav aria-label="下部固定ナビゲーション" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[480px] z-40 bg-brand-black/95 backdrop-blur-md border-t border-brand-pinkBorder px-3 py-2 shadow-2xl">
+      <div class="grid grid-cols-2 gap-2.5">
+        <button type="button" data-action="modal" data-target="phone" class="rounded-full bg-brand-card hover:bg-brand-cardHover border border-brand-pinkBorder text-white py-2.5 px-3 flex items-center justify-center gap-1.5 transition-colors cursor-pointer">
+          <svg class="w-3.5 h-3.5 text-brand-pink shrink-0 pointer-events-none" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/>
+          </svg>
+          <span class="font-maru text-xs font-bold tracking-wide pointer-events-none">お電話予約</span>
+        </button>
+
+        <button type="button" data-action="modal" data-target="linebooking" class="rounded-full bg-brand-pink hover:bg-brand-pinkDeep border border-pink-300/40 text-white py-2.5 px-3 flex items-center justify-center gap-1.5 shadow-xs transition-colors cursor-pointer">
+          <svg class="w-4 h-4 text-white shrink-0 pointer-events-none" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.48 2 2 5.82 2 10.53c0 4.21 3.74 7.74 8.79 8.41.34.07.81.23.93.52.1.26.07.67.03.94l-.15.9c-.05.27-.21 1.05.92.57 1.13-.48 6.1-3.59 8.32-6.15C22.41 13.84 22 12.24 22 10.53 22 5.82 17.52 2 12 2z"/>
+          </svg>
+          <span class="font-maru text-xs font-bold tracking-wide pointer-events-none">公式LINE予約</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- =================================================================
+         11. 汎用モーダル
+         ================================================================= -->
+    <div id="featureModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 backdrop-blur-xs p-3.5">
+      <div class="bg-brand-card w-full max-w-[440px] rounded-[22px] border border-brand-pinkBorder shadow-2xl max-h-[88vh] flex flex-col overflow-hidden text-center">
+        <div class="grid grid-cols-[32px_1fr_32px] items-center px-4 py-3 bg-brand-black border-b border-brand-pinkBorder">
+          <span id="modalSuitIcon" class="text-xs text-brand-pink font-en">♦</span>
+          <h2 id="modalTitle" class="font-maru text-sm font-bold text-white">詳細情報</h2>
+          <button type="button" data-action="modal-close" aria-label="閉じる" class="w-7 h-7 rounded-full bg-brand-card border border-brand-pinkBorder text-white text-xs font-bold flex items-center justify-center hover:border-brand-pink hover:text-brand-pink cursor-pointer">
+            ✕
+          </button>
+        </div>
+
+        <div id="modalBody" class="p-4 sm:p-5 overflow-y-auto text-center space-y-4">
+          <!-- JSで動的生成 -->
+        </div>
+      </div>
+    </div>
+
+    <!-- =================================================================
+         12. 右上「MENU」スライドドロワー（3×3アイコンと同じ順番で統一）
+         ================================================================= -->
+    <div id="sideDrawer" class="fixed inset-0 z-50 hidden justify-end bg-black/85 backdrop-blur-xs">
+      <div class="bg-brand-black w-72 h-full border-l border-brand-pinkBorder shadow-2xl p-5 flex flex-col justify-between overflow-y-auto text-center">
+        <div>
+          <div class="flex items-center justify-between pb-3 border-b border-brand-pinkBorder mb-4">
+            <div class="text-left">
+              <span class="font-en text-sm font-bold tracking-[0.14em] text-white block leading-none">
+                PI<span class="text-brand-pink">E</span>R<span class="text-brand-pink">R</span>ON<span class="text-brand-pink">A</span>
+              </span>
+              <span class="font-maru text-[10.5px] font-bold text-brand-pink">ぴえろな</span>
+            </div>
+            <button type="button" data-action="drawer-close" aria-label="メニューを閉じる" class="w-7 h-7 rounded-full bg-brand-card border border-brand-pinkBorder text-xs font-bold text-white hover:text-brand-pink cursor-pointer">
+              ✕
+            </button>
+          </div>
+
+          <div class="space-y-1 text-center font-maru text-xs font-bold text-white">
+            <button type="button" data-action="drawer-scroll" data-target="schedule" class="w-full py-2.5 px-3 rounded-xl hover:bg-brand-card flex items-center justify-center gap-2 transition-colors cursor-pointer">
+              <span class="pointer-events-none">♠ 本日の出勤</span>
+              <span id="drawerTherapistBadge" class="px-2 py-0.5 rounded-full bg-brand-pinkSoft border border-brand-pink/40 text-brand-pink font-sans text-[10px] pointer-events-none">近日公開</span>
+            </button>
+            <button type="button" data-action="drawer-scroll" data-target="pricing" class="w-full py-2.5 px-3 rounded-xl hover:bg-brand-card transition-colors cursor-pointer">
+              <span class="text-brand-pink pointer-events-none">♦</span> <span class="pointer-events-none">料金</span>
+            </button>
+            <button type="button" data-action="drawer-scroll" data-target="concept" class="w-full py-2.5 px-3 rounded-xl hover:bg-brand-card transition-colors cursor-pointer">
+              <span class="text-brand-pink pointer-events-none">♦</span> <span class="pointer-events-none">ぴえろなの世界観</span>
+            </button>
+            <button type="button" data-action="drawer-modal" data-target="options" class="w-full py-2.5 px-3 rounded-xl hover:bg-brand-card transition-colors cursor-pointer">
+              <span class="text-brand-pink pointer-events-none">♥</span> <span class="pointer-events-none">オリジナルOP</span>
+            </button>
+            <button type="button" data-action="drawer-scroll" data-target="news" class="w-full py-2.5 px-3 rounded-xl hover:bg-brand-card transition-colors cursor-pointer">
+              <span class="text-brand-pink pointer-events-none">♥</span> <span class="pointer-events-none">ぴえろな通信</span>
+            </button>
+            <button type="button" data-action="drawer-modal" data-target="reviews" class="w-full py-2.5 px-3 rounded-xl hover:bg-brand-card transition-colors cursor-pointer">
+              <span class="pointer-events-none">♣</span> <span class="pointer-events-none">クチコミ</span>
+            </button>
+            <button type="button" data-action="drawer-scroll" data-target="guide" class="w-full py-2.5 px-3 rounded-xl hover:bg-brand-card transition-colors cursor-pointer">
+              <span class="pointer-events-none">♠</span> <span class="pointer-events-none">初めての方</span>
+            </button>
+            <button type="button" data-action="drawer-modal" data-target="coupon" class="w-full py-2.5 px-3 rounded-xl hover:bg-brand-card transition-colors cursor-pointer">
+              <span class="text-brand-pink pointer-events-none">♥</span> <span class="pointer-events-none">クーポン</span>
+            </button>
+            <button type="button" data-action="drawer-modal" data-target="terms" class="w-full py-2.5 px-3 rounded-xl hover:bg-brand-card transition-colors cursor-pointer">
+              <span class="text-brand-pink pointer-events-none">♦</span> <span class="pointer-events-none">ご利用規約</span>
+            </button>
+            <button type="button" data-action="drawer-modal" data-target="recruit" class="w-full py-2.5 px-3 rounded-xl hover:bg-brand-card transition-colors cursor-pointer">
+              <span class="pointer-events-none">♣</span> <span class="pointer-events-none">セラピスト募集</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="space-y-2 mt-4">
+          <button type="button" data-action="drawer-modal" data-target="phone" class="w-full rounded-full bg-brand-card border border-brand-pinkBorder text-white font-maru font-bold text-xs py-2.5 transition-colors cursor-pointer">
+            お電話予約へ進む
+          </button>
+          <button type="button" data-action="drawer-modal" data-target="linebooking" class="w-full rounded-full bg-brand-pink hover:bg-brand-pinkDeep text-white font-maru font-bold text-xs py-2.5 shadow-xs transition-colors cursor-pointer">
+            公式LINE予約へ進む
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- =================================================================
+         13. 通知トースト
+         ================================================================= -->
+    <div id="toastBanner" class="fixed top-20 left-1/2 -translate-x-1/2 z-50 hidden items-center justify-center rounded-full bg-brand-black text-white border border-brand-pink font-sans text-xs font-bold px-4 py-2.5 shadow-lg whitespace-nowrap">
+      <span id="toastText">✓ コピーしました</span>
+    </div>
+
+  </div>
+
+  <script>
+    // =================================================================
+    // 【店舗基本設定】電話番号・公式LINE URL
+    // =================================================================
+    const PHONE_DISPLAY = '070-3294-3808';
+    const PHONE_TEL = 'tel:07032943808';
+    const OFFICIAL_LINE_URL = 'https://lin.ee/9xzUhQU';
+
+    // =================================================================
+    // 【Googleスプレッドシート自動連携設定】
+    // 後日、Googleスプレッドシートで「ウェブに公開（CSV）」したURLを
+    // 下記の '' の中に貼るだけで、HTMLを触らず自動反映されます。
+    // =================================================================
+    const SHEET_CSV_URLS = {
+      therapists: '', // 例: 'https://docs.google.com/spreadsheets/d/e/xxxx/pub?gid=0&single=true&output=csv'
+      news: '',       // 例: 'https://docs.google.com/spreadsheets/d/e/xxxx/pub?gid=1111&single=true&output=csv'
+      reviews: ''     // 例: 'https://docs.google.com/spreadsheets/d/e/xxxx/pub?gid=2222&single=true&output=csv'
+    };
+
+    // =================================================================
+    // 初期データ（スプレッドシート未接続時は「近日公開」状態で表示）
+    // =================================================================
+    let therapists = [];
+
+    let newsPosts = [
+      {
+        id: 'post-open',
+        category: 'campaign',
+        badge: 'お知らせ',
+        date: 'COMING SOON',
+        author: 'Pierrona 公式',
+        title: '静岡市発〜派遣型メンズエステ「Pierrona（ぴえろな）」近日公開！',
+        body: '現在オープンに向けて準備を進めております。セラピスト情報・出勤スケジュール・キャンペーン・写メ日記は順次公開いたします。公式LINEを友だち追加してお待ちください♪',
+        photoUrl: '',
+        photoLabel: 'PIERRONA SHIZUOKA｜COMING SOON'
+      }
+    ];
+
+    let customerReviews = [];
+    let currentNewsFilter = 'all';
+
+    const COURSES = [
+      { id: '90', label: '90分コース（19,000円／オリジナルOP 1つ・人気No.1）', name: '90分コース', price: 19000, opCount: 'オリジナルOP 1つ' },
+      { id: '120', label: '120分コース（24,000円／オリジナルOP 2つ）', name: '120分コース', price: 24000, opCount: 'オリジナルOP 2つ' },
+      { id: '150', label: '150分コース（29,000円／オリジナルOP 3つ・フルコース）', name: '150分コース', price: 29000, opCount: 'オリジナルOP 3つ・フルコース' }
+    ];
+
+    const AREAS = [
+      { id: 'area1', label: '静岡駅・東静岡・静岡インター・大浜エリア（+1,000円）', name: '静岡駅・東静岡・静岡インター・大浜エリア', fee: 1000, feeText: '1,000円' },
+      { id: 'area2', label: '丸子・用宗・久能・慈悲尾エリア（+2,000円）', name: '丸子・用宗・久能・慈悲尾エリア', fee: 2000, feeText: '2,000円' },
+      { id: 'area3', label: '清水・焼津・富士エリア（+3,000円〜）', name: '清水・焼津・富士エリア', fee: 3000, feeText: '3,000円〜' }
+    ];
+
+    const bookingState = {
+      therapistId: 'free',
+      nominationType: 'none',
+      courseId: '90',
+      areaId: 'area1',
+      dateTime: '',
+      guestName: '',
+      note: ''
+    };
+
+    // =================================================================
+    // CSVパーサー（Googleスプレッドシート公開CSV読み込み用）
+    // =================================================================
+    function parseCSV(text) {
+      const rows = [];
+      let row = [];
+      let val = '';
+      let inQuotes = false;
+      for (let i = 0; i < text.length; i++) {
+        const ch = text[i];
+        const next = text[i + 1];
+        if (inQuotes) {
+          if (ch === '"' && next === '"') {
+            val += '"';
+            i++;
+          } else if (ch === '"') {
+            inQuotes = false;
+          } else {
+            val += ch;
+          }
+        } else {
+          if (ch === '"') {
+            inQuotes = true;
+          } else if (ch === ',') {
+            row.push(val.trim());
+            val = '';
+          } else if (ch === '\r' && next === '\n') {
+            row.push(val.trim());
+            rows.push(row);
+            row = [];
+            val = '';
+            i++;
+          } else if (ch === '\n' || ch === '\r') {
+            row.push(val.trim());
+            rows.push(row);
+            row = [];
+            val = '';
+          } else {
+            val += ch;
+          }
+        }
+      }
+      if (val.length > 0 || row.length > 0) {
+        row.push(val.trim());
+        rows.push(row);
+      }
+      if (rows.length < 2) return [];
+      const headers = rows[0].map(h => h.replace(/^\uFEFF/, '').trim());
+      return rows.slice(1)
+        .filter(r => r.some(cell => cell !== ''))
+        .map(r => {
+          const obj = {};
+          headers.forEach((h, idx) => {
+            obj[h] = r[idx] !== undefined ? r[idx] : '';
+          });
+          return obj;
+        });
+    }
+
+    function splitOptionCell(cellText) {
+      if (!cellText) return null;
+      const parts = cellText.split(/[｜|]/);
+      return {
+        title: (parts[0] || '').trim(),
+        desc: (parts[1] || '').trim()
+      };
+    }
+
+    async function loadSpreadsheetData() {
+      try {
+        if (SHEET_CSV_URLS.therapists) {
+          const res = await fetch(SHEET_CSV_URLS.therapists, { cache: 'no-store' });
+          if (res.ok) {
+            const items = parseCSV(await res.text());
+            if (items.length > 0) {
+              therapists = items.map((r, idx) => {
+                const suit = r.suit || '♥';
+                const opts = [splitOptionCell(r.op1), splitOptionCell(r.op2), splitOptionCell(r.op3)].filter(Boolean);
+                return {
+                  id: r.id || `cast-${idx + 1}`,
+                  name: r.name || 'セラピスト',
+                  suit: suit,
+                  suitColor: (suit === '♥' || suit === '♦') ? 'text-brand-pink' : 'text-white',
+                  age: r.age || '20代',
+                  height: r.height || '',
+                  sizes: r.sizes || '',
+                  shift: r.shift || 'お問い合わせください',
+                  catchphrase: r.catchphrase || '',
+                  bio: r.bio || '',
+                  options: opts
+                };
+              });
+              renderTodayTherapistCards();
+            }
+          }
+        }
+
+        if (SHEET_CSV_URLS.news) {
+          const res = await fetch(SHEET_CSV_URLS.news, { cache: 'no-store' });
+          if (res.ok) {
+            const items = parseCSV(await res.text());
+            if (items.length > 0) {
+              newsPosts = items.map((r, idx) => {
+                const cat = (r.category || '').toLowerCase() === 'diary' ? 'diary' : 'campaign';
+                return {
+                  id: `sheet-news-${idx + 1}`,
+                  category: cat,
+                  badge: cat === 'diary' ? '写メ日記' : 'キャンペーン',
+                  date: r.date || '',
+                  author: r.author || 'Pierrona 公式',
+                  title: r.title || '',
+                  body: r.body || '',
+                  photoUrl: r.photoUrl || '',
+                  photoLabel: cat === 'diary' ? 'PHOTO DIARY' : 'CAMPAIGN'
+                };
+              });
+              renderNewsPosts(currentNewsFilter);
+            }
+          }
+        }
+
+        if (SHEET_CSV_URLS.reviews) {
+          const res = await fetch(SHEET_CSV_URLS.reviews, { cache: 'no-store' });
+          if (res.ok) {
+            const items = parseCSV(await res.text());
+            if (items.length > 0) {
+              customerReviews = items.map(r => ({
+                guest: r.guest || '',
+                course: r.course || '',
+                therapist: r.therapist || '',
+                area: r.area || '',
+                comment: r.comment || ''
+              }));
+            }
+          }
+        }
+      } catch (err) {
+        // スプレッドシート未接続・通信エラー時はデフォルトの「近日公開」表示を維持
+      }
+    }
+
+    function buildCastAvatarSVG(cast) {
+      const accent = cast.suit === '♥' || cast.suit === '♦' ? '#FF1E8E' : '#FFFFFF';
+      return `
+        <div class="w-16 h-16 rounded-full bg-brand-pinkSoft border border-brand-pinkBorder flex items-center justify-center mx-auto overflow-hidden shrink-0">
+          <svg class="w-4/5 h-4/5" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="40" cy="30" r="10.5" fill="#121218" stroke="${accent}" stroke-width="1.5"/>
+            <path d="M28 32C28 22 33 17.5 40 17.5C47 17.5 52 22 52 32C52 38 49.5 43 46.5 46" stroke="${accent}" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M31.5 46.5C23.5 49.5 19.5 56.5 18.5 66.5H61.5C60.5 56.5 56.5 49.5 48.5 46.5" fill="${accent}" fill-opacity="0.18" stroke="${accent}" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+      `;
+    }
+
+    function renderTodayTherapistCards() {
+      const container = document.getElementById('todayTherapistList');
+      const badgeEl = document.getElementById('drawerTherapistBadge');
+      if (!container) return;
+
+      if (badgeEl) {
+        if (therapists.length > 0) {
+          badgeEl.textContent = String(therapists.length);
+          badgeEl.className = 'px-2 py-0.5 rounded-full bg-brand-pink text-white font-sans text-[10px] pointer-events-none';
+        } else {
+          badgeEl.textContent = '近日公開';
+          badgeEl.className = 'px-2 py-0.5 rounded-full bg-brand-pinkSoft border border-brand-pink/40 text-brand-pink font-sans text-[10px] pointer-events-none';
+        }
+      }
+
+      if (therapists.length === 0) {
+        container.innerHTML = `
+          <div class="bg-brand-card rounded-[22px] border border-brand-pinkBorder shadow-pinkGlow px-4 py-7 text-center space-y-3">
+            <span class="inline-block px-3 py-0.5 rounded-full bg-brand-pinkSoft border border-brand-pink/40 text-brand-pink font-en text-[10px] font-bold tracking-[0.22em]">
+              COMING SOON
+            </span>
+            <h3 class="font-maru text-base font-bold text-white">
+              出勤セラピスト情報は近日公開予定です
+            </h3>
+            <p class="text-[11.5px] text-brand-silver leading-[2.0]">
+              現在、在籍セラピストのプロフィールと<br>
+              考案「オリジナルOP」を順次準備しております。<br>
+              公式LINEを友だち追加して公開をお待ちください♪
+            </p>
+            <div class="pt-1 flex flex-col sm:flex-row items-center justify-center gap-2">
+              <a href="${OFFICIAL_LINE_URL}" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-5 py-2.5 rounded-full bg-brand-line hover:opacity-95 text-white font-maru font-bold text-xs flex items-center justify-center gap-1.5 transition-opacity">
+                <span>公式LINEを友だち追加する</span>
+              </a>
+              <button type="button" data-action="modal" data-target="recruit" class="w-full sm:w-auto px-5 py-2.5 rounded-full bg-brand-surface hover:bg-brand-cardHover border border-brand-pinkBorder text-brand-silver hover:text-brand-pink font-maru font-bold text-xs transition-colors cursor-pointer">
+                セラピスト募集を見る ›
+              </button>
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = therapists.map((c) => `
+        <article class="bg-brand-card rounded-[22px] border border-brand-pinkBorder shadow-pinkGlow p-4 sm:p-5 text-center relative space-y-3">
+          <span class="absolute top-3.5 left-4 font-en text-sm font-bold ${c.suitColor}" aria-hidden="true">${c.suit}</span>
+
+          <div class="flex flex-col items-center">
+            <span class="px-3 py-0.5 rounded-full bg-brand-pinkSoft text-brand-pink border border-brand-pink/40 text-[10.5px] font-bold mb-2.5">
+              本日出勤 ${c.shift}
+            </span>
+
+            ${buildCastAvatarSVG(c)}
+
+            <h3 class="font-maru text-base font-bold text-white mt-2.5">
+              ${c.name} <span class="text-xs font-sans font-normal text-brand-muted">（${c.age}歳${c.height ? ' / ' + c.height : ''}）</span>
+            </h3>
+            ${c.sizes ? `<p class="text-[10.5px] text-brand-muted mt-0.5">${c.sizes}</p>` : ''}
+
+            ${c.catchphrase ? `
+              <p class="mt-2 px-3 py-0.5 rounded-full bg-brand-surface border border-brand-pinkBorder text-[11px] font-bold text-brand-pink">
+                「${c.catchphrase}」
+              </p>
+            ` : ''}
+
+            ${c.bio ? `<p class="text-[11.5px] text-brand-silver leading-relaxed mt-2.5">${c.bio}</p>` : ''}
+          </div>
+
+          ${c.options && c.options.length > 0 ? `
+            <div class="rounded-2xl bg-brand-surface border border-brand-pinkBorder p-3.5 text-center space-y-2">
+              <p class="font-maru text-xs font-bold text-brand-pink">
+                ♥ ${c.name}のオリジナルOP ♥
+              </p>
+              <div class="flex flex-wrap items-center justify-center gap-1.5">
+                ${c.options.map((opt, idx) => `
+                  <span class="inline-block px-3 py-1 rounded-full bg-brand-black border border-brand-pink/50 text-[11px] font-bold text-white">
+                    ${idx + 1}. ${opt.title}
+                  </span>
+                `).join('')}
+              </div>
+              <div class="space-y-1 pt-1">
+                ${c.options.map((opt, idx) => opt.desc ? `
+                  <p class="text-[10px] text-brand-muted">${idx + 1}. ${opt.desc}</p>
+                ` : '').join('')}
+              </div>
+            </div>
+          ` : ''}
+
+          <div class="pt-0.5">
+            <button type="button" data-action="select-cast" data-cast-id="${c.id}" class="w-full rounded-full bg-brand-pink hover:bg-brand-pinkDeep text-white font-maru font-bold text-xs py-3 shadow-xs transition-colors cursor-pointer">
+              ♥ このセラピストで予約する
+            </button>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function renderNewsPosts(filter = 'all') {
+      currentNewsFilter = filter;
+      const listEl = document.getElementById('newsPostList');
+      if (!listEl) return;
+
+      document.querySelectorAll('.news-tab-btn').forEach((btn) => {
+        if (btn.getAttribute('data-filter') === filter) {
+          btn.classList.add('bg-brand-pink', 'text-white');
+          btn.classList.remove('text-brand-silver');
+        } else {
+          btn.classList.remove('bg-brand-pink', 'text-white');
+          btn.classList.add('text-brand-silver');
+        }
+      });
+
+      const filtered = filter === 'all' ? newsPosts : newsPosts.filter(p => p.category === filter);
+
+      if (filtered.length === 0) {
+        listEl.innerHTML = `
+          <div class="rounded-2xl bg-brand-surface border border-brand-pinkBorder p-5 text-center space-y-1.5">
+            <span class="font-en text-[10px] font-bold tracking-[0.22em] text-brand-pink uppercase">COMING SOON</span>
+            <p class="font-maru text-xs font-bold text-white">ただいま準備中です（近日公開）</p>
+            <p class="text-[11px] text-brand-muted">順次公開いたしますので、今しばらくお待ちください。</p>
+          </div>
+        `;
+        return;
+      }
+
+      listEl.innerHTML = filtered.map(post => `
+        <article class="rounded-2xl bg-brand-surface border border-brand-pinkBorder p-3.5 space-y-2 text-center">
+          <div class="flex items-center justify-center gap-2 text-[10px]">
+            <span class="px-2.5 py-0.5 rounded-full ${post.category === 'campaign' ? 'bg-brand-pink text-white' : 'bg-brand-pinkSoft border border-brand-pink/50 text-brand-pink'} font-bold">
+              ${post.badge}
+            </span>
+            <span class="text-brand-muted font-en">${post.date}</span>
+            <span class="text-white font-bold">${post.author}</span>
+          </div>
+
+          <h3 class="font-maru text-xs font-bold text-white leading-relaxed pt-0.5">
+            ${post.title}
+          </h3>
+
+          ${post.photoUrl ? `
+            <div class="rounded-xl overflow-hidden border border-brand-pinkBorder/60 bg-brand-black">
+              <img src="${post.photoUrl}" alt="${post.title}" class="w-full max-h-60 object-cover mx-auto" onerror="this.parentElement.style.display='none'">
+            </div>
+          ` : ''}
+
+          <p class="text-[11px] text-brand-silver leading-relaxed">
+            ${post.body}
+          </p>
+        </article>
+      `).join('');
+    }
+
+    function scrollToSection(sectionId) {
+      const target = document.getElementById(sectionId);
+      if (target) {
+        const yOffset = -96;
+        const y = target.getBoundingClientRect().top + window.pageYOffset + yOffset;
+        window.scrollTo({ top: y, behavior: 'smooth' });
+      }
+    }
+
+    function openFeatureModal(key, castId = null) {
+      const titleEl = document.getElementById('modalTitle');
+      const suitEl = document.getElementById('modalSuitIcon');
+      const bodyEl = document.getElementById('modalBody');
+
+      if (key === 'reserveChoice') {
+        const cast = castId ? therapists.find(c => c.id === castId) : null;
+        suitEl.textContent = '♥';
+        titleEl.textContent = 'ご予約方法を選択｜Pierrona ぴえろな';
+        bodyEl.innerHTML = `
+          <div class="space-y-3.5 text-center">
+            <p class="text-xs text-brand-silver leading-relaxed">
+              ご希望のご予約方法をお選びください。<br>
+              ${cast ? `<span class="inline-block mt-1 px-3 py-0.5 rounded-full bg-brand-pinkSoft border border-brand-pink/40 text-brand-pink font-bold">♥ ご選択中のセラピスト：${cast.name}（${cast.age}歳）</span>` : ''}
+            </p>
+
+            <div class="space-y-2.5">
+              <button type="button" data-action="modal" data-target="phone" ${castId ? `data-cast-id="${castId}"` : ''} class="w-full rounded-2xl bg-brand-surface hover:bg-brand-cardHover border border-brand-pinkBorder p-4 text-center space-y-1 transition-colors group cursor-pointer">
+                <div class="flex items-center justify-center gap-2 pointer-events-none">
+                  <svg class="w-4 h-4 text-brand-pink" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/></svg>
+                  <span class="font-maru text-sm font-bold text-white group-hover:text-brand-pink transition-colors">お電話でのご予約</span>
+                </div>
+                <p class="text-[10.5px] text-brand-muted pointer-events-none">${PHONE_DISPLAY}（12:00〜翌3:00）</p>
+              </button>
+
+              <button type="button" data-action="modal" data-target="linebooking" ${castId ? `data-cast-id="${castId}"` : ''} class="w-full rounded-2xl bg-brand-pinkSoft hover:bg-brand-pink/25 border border-brand-pink p-4 text-center space-y-1 transition-colors group cursor-pointer">
+                <div class="flex items-center justify-center gap-2 pointer-events-none">
+                  <svg class="w-4 h-4 text-brand-line" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 5.82 2 10.53c0 4.21 3.74 7.74 8.79 8.41.34.07.81.23.93.52.1.26.07.67.03.94l-.15.9c-.05.27-.21 1.05.92.57 1.13-.48 6.1-3.59 8.32-6.15C22.41 13.84 22 12.24 22 10.53 22 5.82 17.52 2 12 2z"/></svg>
+                  <span class="font-maru text-sm font-bold text-white group-hover:text-brand-pink transition-colors">公式LINEでのご予約</span>
+                </div>
+                <p class="text-[10.5px] text-brand-silver pointer-events-none">料金の自動計算＆予約テンプレート作成で簡単送信</p>
+              </button>
+            </div>
+          </div>
+        `;
+      } else if (key === 'coupon') {
+        suitEl.textContent = '♥';
+        titleEl.textContent = 'クーポン｜Pierrona ぴえろな';
+        bodyEl.innerHTML = `
+          <div class="space-y-4 text-center">
+            <div class="rounded-2xl bg-brand-surface border border-dashed border-brand-pink p-5 space-y-2.5 shadow-pinkGlow">
+              <span class="inline-block px-3 py-0.5 rounded-full bg-brand-pink text-white text-[10px] font-bold tracking-widest">
+                ♥ 公式LINE会員特典 ♥
+              </span>
+              <h3 class="font-maru text-base sm:text-lg font-bold text-white pt-1">
+                公式LINE友だち追加（無料会員登録）で<br>
+                <span class="text-brand-pink">限定クーポンをプレゼント中！</span>
+              </h3>
+              <p class="text-[11px] text-brand-silver leading-relaxed">
+                公式LINEを友だち追加していただくだけで、<br>
+                お得にご利用いただける限定クーポンや<br>
+                最新の出勤情報をお届けいたします♪
+              </p>
+            </div>
+
+            <div class="space-y-2.5">
+              <a href="${OFFICIAL_LINE_URL}" target="_blank" rel="noopener noreferrer" class="w-full rounded-full bg-brand-line hover:opacity-95 text-white font-bold text-xs py-3.5 flex items-center justify-center gap-1.5 shadow-xs transition-opacity">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 5.82 2 10.53c0 4.21 3.74 7.74 8.79 8.41.34.07.81.23.93.52.1.26.07.67.03.94l-.15.9c-.05.27-.21 1.05.92.57 1.13-.48 6.1-3.59 8.32-6.15C22.41 13.84 22 12.24 22 10.53 22 5.82 17.52 2 12 2z"/></svg>
+                <span>公式LINEを友だち追加する</span>
+              </a>
+              <button type="button" data-action="modal" data-target="linebooking" class="w-full rounded-full bg-brand-pink hover:bg-brand-pinkDeep text-white font-maru font-bold text-xs py-3 shadow-xs transition-colors cursor-pointer">
+                WEB予約・料金シミュレーションへ進む ›
+              </button>
+            </div>
+          </div>
+        `;
+      } else if (key === 'reviews') {
+        suitEl.textContent = '♣';
+        titleEl.textContent = 'お客様クチコミ｜Pierrona ぴえろな';
+        if (customerReviews.length === 0) {
+          bodyEl.innerHTML = `
+            <div class="rounded-2xl bg-brand-surface border border-brand-pinkBorder p-5 text-center space-y-2.5">
+              <span class="inline-block px-3 py-0.5 rounded-full bg-brand-pinkSoft border border-brand-pink/40 text-brand-pink font-en text-[10px] font-bold tracking-[0.22em]">
+                COMING SOON
+              </span>
+              <h3 class="font-maru text-sm font-bold text-white">
+                お客様クチコミは近日公開予定です
+              </h3>
+              <p class="text-[11.5px] text-brand-silver leading-relaxed">
+                ご利用いただいたお客様からのご感想を順次掲載してまいります。<br>
+                ご予約・お問い合わせは公式LINEまたはお電話にて承っております。
+              </p>
+              <div class="pt-1">
+                <a href="${OFFICIAL_LINE_URL}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-brand-line text-white font-maru font-bold text-xs">
+                  公式LINEはこちら
+                </a>
+              </div>
+            </div>
+          `;
+        } else {
+          bodyEl.innerHTML = `
+            <div class="space-y-3 text-center">
+              <p class="text-[11.5px] text-brand-silver leading-relaxed">
+                Pierrona（ぴえろな）をご利用いただいた<br>
+                お客様からのリアルなご感想をご紹介いたします。
+              </p>
+              <div class="space-y-2.5 text-center">
+                ${customerReviews.map(rev => `
+                  <div class="rounded-2xl bg-brand-surface border border-brand-pinkBorder p-3.5 space-y-1.5">
+                    <div class="flex items-center justify-center gap-2 text-[10.5px]">
+                      <span class="text-brand-pink tracking-widest font-bold">★★★★★</span>
+                      <span class="px-2 py-0.5 rounded-full bg-brand-black border border-brand-pinkBorder text-white font-bold">${rev.therapist}</span>
+                    </div>
+                    <p class="text-[10px] text-brand-muted">
+                      ${rev.guest} ／ ${rev.course} ／ ${rev.area}
+                    </p>
+                    <p class="text-[11.5px] text-brand-silver leading-relaxed pt-1">
+                      「${rev.comment}」
+                    </p>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          `;
+        }
+      } else if (key === 'phone') {
+        const cast = castId ? therapists.find(c => c.id === castId) : null;
+        suitEl.textContent = '♥';
+        titleEl.textContent = 'お電話予約｜Pierrona ぴえろな';
+        bodyEl.innerHTML = `
+          <div class="space-y-3 text-center">
+            <p class="text-xs text-brand-silver leading-relaxed">
+              お電話でのご予約・お問い合わせは下記番号までお気軽におかけください。<br>
+              ${cast ? `<span class="inline-block mt-1 px-3 py-0.5 rounded-full bg-brand-pinkSoft border border-brand-pink/40 text-brand-pink font-bold">♥ ご希望セラピスト：${cast.name}（${cast.age}歳）</span>` : ''}
+            </p>
+            <div class="rounded-2xl bg-brand-surface border border-brand-pinkBorder p-4 space-y-2">
+              <p class="text-[10.5px] font-bold text-brand-pink">受付時間：12:00〜翌3:00</p>
+              <p class="font-en text-2xl font-bold text-white tracking-wider">${PHONE_DISPLAY}</p>
+              <p class="text-[10px] text-brand-muted">ご希望日時・コース・ホテルエリアをお伝えください。<br>交通費を含めた合計料金をご案内いたします（※別途ホテル代）。</p>
+            </div>
+            <a href="${PHONE_TEL}" class="w-full rounded-full bg-brand-pink hover:bg-brand-pinkDeep text-white font-maru font-bold text-xs py-3.5 flex items-center justify-center gap-2 shadow-xs transition-colors">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/></svg>
+              <span>今すぐ電話をかける（${PHONE_DISPLAY}）</span>
+            </a>
+            <button type="button" data-action="modal" data-target="linebooking" class="text-[11px] font-bold text-brand-silver hover:text-brand-pink underline underline-offset-4 cursor-pointer">
+              公式LINEで予約メッセージを作成する ›
+            </button>
+          </div>
+        `;
+      } else if (key === 'options') {
+        suitEl.textContent = '♥';
+        titleEl.textContent = 'オリジナルOP｜Pierrona ぴえろな';
+        const castListHtml = therapists.length > 0
+          ? `<div class="space-y-2.5 text-center">
+              ${therapists.map(c => `
+                <div class="rounded-2xl bg-brand-surface border border-brand-pinkBorder p-3.5">
+                  <p class="font-maru text-xs font-bold text-brand-pink mb-1.5">${c.suit} ${c.name}（${c.age}歳）のオリジナルOP</p>
+                  <ul class="text-[11px] text-white space-y-1.5">
+                    ${c.options.map((opt, idx) => `<li><strong>${idx + 1}. ${opt.title}</strong>${opt.desc ? `<br><span class="text-[10px] text-brand-muted">${opt.desc}</span>` : ''}</li>`).join('')}
+                  </ul>
+                  <button type="button" data-action="select-cast" data-cast-id="${c.id}" class="mt-3 inline-block rounded-full bg-brand-pink text-white text-[10.5px] font-bold px-4 py-2 cursor-pointer">
+                    ${c.name}で予約する ›
+                  </button>
+                </div>
+              `).join('')}
+            </div>`
+          : `<div class="rounded-2xl bg-brand-surface border border-brand-pinkBorder p-4 text-center space-y-1.5">
+              <span class="font-en text-[10px] font-bold tracking-[0.22em] text-brand-pink uppercase">COMING SOON</span>
+              <p class="font-maru text-xs font-bold text-white">各セラピスト別のオリジナルOPは近日公開予定です</p>
+              <p class="text-[10.5px] text-brand-muted">在籍セラピスト公開にあわせて順次掲載いたします。</p>
+            </div>`;
+
+        bodyEl.innerHTML = `
+          <div class="space-y-3 text-center">
+            <p class="text-xs text-brand-silver leading-[2.0]">
+              決まりきったオプションだけじゃつまらない！<br>
+              ぴえろなのオプションは、<br>
+              セラピスト一人ひとりの自由な発想から生まれます。<br>
+              <strong class="text-white">みんな違って、みんないい。</strong>
+            </p>
+            <div class="rounded-xl bg-brand-pinkSoft border border-brand-pink/50 py-2 px-3">
+              <p class="text-xs font-bold text-brand-pink leading-relaxed">
+                追加料金なしで<br>
+                コースに含まれます。
+              </p>
+            </div>
+          </div>
+          ${castListHtml}
+        `;
+      } else if (key === 'recruit') {
+        suitEl.textContent = '♣';
+        titleEl.textContent = 'セラピスト募集｜Pierrona ぴえろな';
+        bodyEl.innerHTML = `
+          <p class="text-xs text-brand-silver leading-[2.0]">
+            <strong class="text-brand-pink">未経験大歓迎・18歳〜35歳くらい（高校生不可）</strong><br>
+            雑談だけでも構いません！<br>
+            お気軽にお問い合わせください。
+          </p>
+          <div class="grid grid-cols-2 gap-2 text-[11px] text-white">
+            <div class="rounded-xl bg-brand-surface border border-brand-pinkBorder p-2.5 font-bold">♥ 完全歩合の高バック</div>
+            <div class="rounded-xl bg-brand-surface border border-brand-pinkBorder p-2.5 font-bold">♠ 毎回全額日払い</div>
+            <div class="rounded-xl bg-brand-surface border border-brand-pinkBorder p-2.5 font-bold">♦ 安心サポート体制</div>
+            <div class="rounded-xl bg-brand-surface border border-brand-pinkBorder p-2.5 font-bold">♣ 自由出勤・顔出しなし可</div>
+          </div>
+          <div class="rounded-2xl bg-brand-pinkSoft border border-brand-pink/40 p-3.5 text-center space-y-2">
+            <p class="text-[11px] font-bold text-white">
+              ▼ 公式LINEまたはお電話よりご応募いただけます ▼
+            </p>
+            <input id="recruitNameInput" type="text" placeholder="お名前（ニックネーム可）" class="w-full rounded-full bg-brand-black border border-brand-pinkBorder text-white placeholder-brand-muted px-3 py-2 text-xs text-center">
+            <input id="recruitAgeInput" type="text" placeholder="ご年齢・ご希望（例：22歳・まずは話を聞きたい）" class="w-full rounded-full bg-brand-black border border-brand-pinkBorder text-white placeholder-brand-muted px-3 py-2 text-xs text-center">
+            <button type="button" data-action="copy-recruit" class="w-full rounded-full bg-brand-line text-white font-bold text-xs py-2.5 cursor-pointer">
+              求人応募文面をコピーして公式LINEへ
+            </button>
+            <a href="${PHONE_TEL}" class="inline-block text-[11px] font-bold text-brand-silver hover:text-brand-pink underline underline-offset-4 pt-1">
+              お電話でお問い合わせ（${PHONE_DISPLAY}） ›
+            </a>
+          </div>
+        `;
+      } else if (key === 'terms') {
+        suitEl.textContent = '♠';
+        titleEl.textContent = 'ご利用規約｜Pierrona ぴえろな';
+        bodyEl.innerHTML = `
+          <div class="space-y-3 text-center text-xs leading-relaxed">
+            <div class="rounded-2xl bg-brand-surface border border-brand-pinkBorder p-3.5 space-y-2">
+              <h3 class="font-maru text-xs font-bold text-brand-pink border-b border-brand-pinkBorder pb-1.5">
+                🕊 ご利用にあたって
+              </h3>
+              <p class="text-brand-silver">
+                ※当店は風俗店ではございません。<br>
+                静岡市発〜派遣型メンズエステ店です。<br>
+                ホテル限定派遣（ご自宅への派遣は不可・別途ホテル代）となり、<br>
+                医療行為・性的サービスは一切行っておりません。
+              </p>
+              <p class="text-brand-silver">
+                施術前のシャワー・紙ショーツの着用を<br>
+                必ずお願いいたします。<br>
+                <span class="text-[11px] text-brand-muted">※シャワー・お着替え等の時間も<br>コース時間に含まれます。</span>
+              </p>
+              <p class="text-brand-silver">
+                交通状況や天候などにより、<br>
+                セラピストの到着が遅れる場合があります。<br>
+                その際は速やかにご連絡いたしますので、<br>
+                あらかじめご了承ください。
+              </p>
+            </div>
+
+            <div class="rounded-2xl bg-brand-surface border border-brand-pinkBorder p-3.5 space-y-2">
+              <h3 class="font-maru text-xs font-bold text-brand-pink border-b border-brand-pinkBorder pb-1.5">
+                🚫 ご利用をお断りする方
+              </h3>
+              <ul class="text-brand-silver space-y-1">
+                <li>性的サービスを求める方</li>
+                <li>暴力団関係者</li>
+                <li>スカウト行為</li>
+                <li>泥酔者・薬物使用者</li>
+                <li>感染症・伝染性皮膚炎</li>
+                <li>重度の水虫・皮膚炎症のある方</li>
+                <li>手術直後・病気・体力が著しく低下している方</li>
+                <li>極端に不衛生な方</li>
+                <li>18歳未満の方</li>
+              </ul>
+            </div>
+
+            <div class="rounded-2xl bg-brand-surface border border-brand-pinkBorder p-3.5 space-y-2.5">
+              <h3 class="font-maru text-xs font-bold text-brand-pink border-b border-brand-pinkBorder pb-1.5">
+                ⚠ 禁止事項
+              </h3>
+
+              <div>
+                <p class="font-bold text-brand-pink">1. セラピストへの迷惑行為</p>
+                <ul class="text-brand-silver space-y-0.5 mt-1">
+                  <li>暴言・暴力・脅迫行為</li>
+                  <li>お触り行為</li>
+                  <li>大声や騒音などの迷惑行為</li>
+                </ul>
+              </div>
+
+              <div>
+                <p class="font-bold text-brand-pink">2. 不正・犯罪行為</p>
+                <ul class="text-brand-silver space-y-0.5 mt-1">
+                  <li>無理なサービス要求・強要行為</li>
+                  <li>盗撮・盗聴行為</li>
+                  <li>薬物使用・セラピストへの強要行為</li>
+                  <li>スカウト・引き抜き行為</li>
+                </ul>
+              </div>
+
+              <div>
+                <p class="font-bold text-brand-pink">3. 外部影響・SNS関連</p>
+                <ul class="text-brand-silver space-y-0.5 mt-1">
+                  <li>SNS等での当店・セラピスト情報の公開</li>
+                  <li>誹謗中傷・ストーカー行為</li>
+                </ul>
+              </div>
+
+              <div>
+                <p class="font-bold text-brand-pink">4. その他営業妨害</p>
+                <p class="text-brand-silver mt-1">
+                  上記に該当しないが、<br>
+                  当店が営業妨害と判断した行為
+                </p>
+              </div>
+
+              <div class="rounded-xl bg-brand-pinkSoft border border-brand-pink/50 p-2.5 text-[11px] font-bold text-white">
+                上記に該当した場合、<br>
+                即時サービス中止・退室となり<br>
+                返金はいたしません。<br>
+                悪質な場合は<br>
+                警察通報・損害賠償請求を行います。
+              </div>
+            </div>
+
+            <div class="rounded-2xl bg-brand-surface border border-brand-pinkBorder p-3.5 space-y-2">
+              <h3 class="font-maru text-xs font-bold text-brand-pink border-b border-brand-pinkBorder pb-1.5">
+                💰 キャンセル料
+              </h3>
+              <div class="rounded-xl bg-brand-black border border-brand-pinkBorder p-2.5 space-y-1.5">
+                <p class="text-brand-silver">
+                  <span class="font-bold text-white">ご予約確定〜ご予約時間の3時間前まで</span><br>
+                  <span class="text-brand-pink font-bold">コース料金の50％</span>
+                </p>
+                <p class="text-brand-silver">
+                  <span class="font-bold text-white">ご予約時間の3時間以内・無断キャンセル</span><br>
+                  <span class="text-brand-pink font-bold">コース料金の100％</span>
+                </p>
+              </div>
+              <p class="text-brand-silver">
+                セラピスト到着後のキャンセルは<br>
+                できかねますのでご了承ください。
+              </p>
+              <p class="text-brand-silver">
+                キャンセル料未払いの場合、<br>
+                次回予約はお受けできません。<br>
+                悪質なキャンセル・イタズラ予約は<br>
+                法的手段を取る場合があります。
+              </p>
+            </div>
+
+            <div class="rounded-2xl bg-brand-surface border border-brand-pinkBorder p-3.5 space-y-1.5">
+              <h3 class="font-maru text-xs font-bold text-brand-pink border-b border-brand-pinkBorder pb-1.5">
+                💬 免責事項
+              </h3>
+              <p class="text-brand-silver">
+                施術後に体調不良・痛み・皮膚トラブル等が<br>
+                発生しても、当店は責任を負いかねます。<br>
+                ご自身の体調に十分ご注意ください。
+              </p>
+            </div>
+
+            <div class="rounded-2xl bg-brand-pinkSoft border border-brand-pink/40 p-3.5 text-center space-y-1.5">
+              <h3 class="font-maru text-xs font-bold text-brand-pink">
+                🌸 最後に
+              </h3>
+              <p class="text-white">
+                ぴえろなは「癒し」と「安心」を<br>
+                大切にしています。<br>
+                お客様・セラピスト双方が<br>
+                気持ちよく過ごせる時間のために、<br>
+                ご理解とご協力をお願いいたします。
+              </p>
+            </div>
+          </div>
+        `;
+      } else if (key === 'linebooking') {
+        if (castId) bookingState.therapistId = castId;
+        suitEl.textContent = '♥';
+        titleEl.textContent = '公式LINE予約・料金シミュレーション';
+        bodyEl.innerHTML = `
+          <p class="text-[11px] text-brand-muted">ご希望内容を選ぶと、交通費込みの合計金額の自動計算と公式LINE送信用テキストが自動生成されます。</p>
+          <div class="space-y-2.5 text-center">
+            <div>
+              <label for="modalCastSelect" class="block text-[11px] font-bold text-brand-pink mb-1">♥ ご希望セラピスト</label>
+              <select id="modalCastSelect" onchange="updateBookingPreview()" class="w-full rounded-full bg-brand-black border border-brand-pinkBorder text-white px-3 py-2 text-xs text-center">
+                <option value="free">指名なし（フリー）</option>
+                ${therapists.map(c => `<option value="${c.id}">${c.suit} ${c.name}（${c.age}歳）</option>`).join('')}
+              </select>
+            </div>
+
+            <div id="nominationTypeBox" class="hidden">
+              <label for="modalNominationSelect" class="block text-[11px] font-bold text-brand-pink mb-1">指名区分</label>
+              <select id="modalNominationSelect" onchange="updateBookingPreview()" class="w-full rounded-full bg-brand-black border border-brand-pinkBorder text-white px-3 py-2 text-xs text-center">
+                <option value="none">初回指名（0円）</option>
+                <option value="repeat">本指名（+1,000円）</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="modalCourseSelect" class="block text-[11px] font-bold text-brand-pink mb-1">♦ ご希望コース</label>
+              <select id="modalCourseSelect" onchange="updateBookingPreview()" class="w-full rounded-full bg-brand-black border border-brand-pinkBorder text-white px-3 py-2 text-xs text-center">
+                ${COURSES.map(c => `<option value="${c.id}">${c.label}</option>`).join('')}
+              </select>
+            </div>
+
+            <div>
+              <label for="modalAreaSelect" class="block text-[11px] font-bold text-brand-pink mb-1">♣ ホテルエリア（出張交通費自動計算）</label>
+              <select id="modalAreaSelect" onchange="updateBookingPreview()" class="w-full rounded-full bg-brand-black border border-brand-pinkBorder text-white px-3 py-2 text-xs text-center">
+                ${AREAS.map(a => `<option value="${a.id}">${a.label}</option>`).join('')}
+              </select>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2">
+              <div>
+                <label for="modalDateInput" class="block text-[11px] font-bold text-brand-pink mb-1">♠ ご希望日時</label>
+                <input id="modalDateInput" type="text" placeholder="例：本日 21:00〜" oninput="updateBookingPreview()" class="w-full rounded-full bg-brand-black border border-brand-pinkBorder text-white placeholder-brand-muted px-2.5 py-2 text-xs text-center">
+              </div>
+              <div>
+                <label for="modalNameInput" class="block text-[11px] font-bold text-brand-pink mb-1">お名前（ニックネーム可）</label>
+                <input id="modalNameInput" type="text" placeholder="例：たなか" oninput="updateBookingPreview()" class="w-full rounded-full bg-brand-black border border-brand-pinkBorder text-white placeholder-brand-muted px-2.5 py-2 text-xs text-center">
+              </div>
+            </div>
+
+            <div>
+              <label for="modalNoteInput" class="block text-[11px] font-bold text-brand-pink mb-1">ご希望のオリジナルOP・ご要望</label>
+              <input id="modalNoteInput" type="text" placeholder="例：おまかせで！" oninput="updateBookingPreview()" class="w-full rounded-full bg-brand-black border border-brand-pinkBorder text-white placeholder-brand-muted px-3 py-2 text-xs text-center">
+            </div>
+
+            <!-- 自動計算お見積り表示ボックス -->
+            <div id="estimateBox" class="rounded-2xl bg-brand-pinkSoft border border-brand-pink/60 p-3 text-center space-y-1">
+              <!-- JSで動的更新 -->
+            </div>
+
+            <div class="rounded-2xl bg-brand-surface border border-brand-pinkBorder p-3 text-center">
+              <p class="text-[10px] font-bold text-brand-pink mb-1">▼ 公式LINE送信用 予約テンプレート ▼</p>
+              <pre id="modalBookingOutput" class="rounded-xl bg-brand-black border border-brand-pinkBorder p-2.5 text-[11px] font-sans text-white text-center whitespace-pre-wrap leading-relaxed mb-2.5"></pre>
+              <button type="button" data-action="copy-booking" class="w-full rounded-full bg-brand-line hover:opacity-95 text-white font-bold text-xs py-3 flex items-center justify-center gap-1.5 shadow-xs transition-opacity cursor-pointer">
+                <svg class="w-4 h-4 fill-current pointer-events-none" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 5.82 2 10.53c0 4.21 3.74 7.74 8.79 8.41.34.07.81.23.93.52.1.26.07.67.03.94l-.15.9c-.05.27-.21 1.05.92.57 1.13-.48 6.1-3.59 8.32-6.15C22.41 13.84 22 12.24 22 10.53 22 5.82 17.52 2 12 2z"/></svg>
+                <span class="pointer-events-none">ワンタップコピーして公式LINEを起動</span>
+              </button>
+            </div>
+          </div>
+        `;
+
+        setTimeout(() => {
+          const validCast = therapists.some(c => c.id === bookingState.therapistId) ? bookingState.therapistId : 'free';
+          document.getElementById('modalCastSelect').value = validCast;
+          document.getElementById('modalNominationSelect').value = bookingState.nominationType;
+          document.getElementById('modalCourseSelect').value = bookingState.courseId;
+          document.getElementById('modalAreaSelect').value = bookingState.areaId;
+          document.getElementById('modalDateInput').value = bookingState.dateTime;
+          document.getElementById('modalNameInput').value = bookingState.guestName;
+          document.getElementById('modalNoteInput').value = bookingState.note;
+          updateBookingPreview();
+        }, 0);
+      }
+
+      showFeatureModal();
+    }
+
+    function selectCastAndOpenBooking(castId) {
+      bookingState.therapistId = castId;
+      openFeatureModal('reserveChoice', castId);
+      const cast = therapists.find(c => c.id === castId);
+      if (cast) showToast(`${cast.suit}「${cast.name}」を選択しました`);
+    }
+
+    function updateBookingPreview() {
+      const castEl = document.getElementById('modalCastSelect');
+      if (!castEl) return;
+
+      bookingState.therapistId = castEl.value;
+      const nomBox = document.getElementById('nominationTypeBox');
+      if (bookingState.therapistId === 'free') {
+        nomBox.classList.add('hidden');
+      } else {
+        nomBox.classList.remove('hidden');
+      }
+
+      bookingState.nominationType = document.getElementById('modalNominationSelect').value;
+      bookingState.courseId = document.getElementById('modalCourseSelect').value;
+      bookingState.areaId = document.getElementById('modalAreaSelect').value;
+      bookingState.dateTime = document.getElementById('modalDateInput').value;
+      bookingState.guestName = document.getElementById('modalNameInput').value;
+      bookingState.note = document.getElementById('modalNoteInput').value;
+
+      const courseObj = COURSES.find(c => c.id === bookingState.courseId) || COURSES[0];
+      const areaObj = AREAS.find(a => a.id === bookingState.areaId) || AREAS[0];
+      const castObj = therapists.find(c => c.id === bookingState.therapistId);
+
+      const nomFee = (castObj && bookingState.nominationType === 'repeat') ? 1000 : 0;
+      const total = courseObj.price + areaObj.fee + nomFee;
+      const suffix = areaObj.id === 'area3' ? '〜' : '';
+
+      const castLabel = castObj
+        ? `${castObj.suit} ${castObj.name}${bookingState.nominationType === 'repeat' ? '（本指名 +1,000円）' : ''}`
+        : '指名なし（フリー）';
+
+      document.getElementById('estimateBox').innerHTML = `
+        <p class="text-[10.5px] font-bold text-white">合計料金目安（交通費${nomFee > 0 ? '・本指名料' : ''}込み）</p>
+        <p class="font-en text-xl font-bold text-brand-pink">${total.toLocaleString()}<span class="text-xs font-sans font-bold text-white ml-0.5">円${suffix}</span></p>
+        <p class="text-[10px] text-brand-silver">
+          コース ${courseObj.price.toLocaleString()}円 ＋ 交通費 ${areaObj.feeText}${nomFee > 0 ? ' ＋ 本指名料 1,000円' : ''}
+        </p>
+        <p class="text-[10.5px] font-bold text-brand-pink pt-0.5">
+          ※別途 ホテル代
+        </p>
+      `;
+
+      const msg =
+`【Pierrona ぴえろな 公式LINE予約】
+♥ ご希望セラピスト：${castLabel}
+♦ ご希望コース：${courseObj.name}（${courseObj.price.toLocaleString()}円／${courseObj.opCount}）
+♣ ホテルエリア：${areaObj.name}（交通費 ${areaObj.feeText}）
+♠ ご希望日時：${bookingState.dateTime.trim() || 'ご希望日時をご記入ください'}
+・お名前：${bookingState.guestName.trim() || '未記入'}
+・ご希望のオリジナルOP：${bookingState.note.trim() || 'おまかせ'}
+・合計料金目安：${total.toLocaleString()}円${suffix}（別途 ホテル代）`;
+
+      document.getElementById('modalBookingOutput').textContent = msg;
+    }
+
+    function copyBookingAndOpenLine() {
+      const text = document.getElementById('modalBookingOutput').textContent;
+      copyTextToClipboard(text);
+      setTimeout(() => {
+        window.open(OFFICIAL_LINE_URL, '_blank', 'noopener,noreferrer');
+      }, 450);
+    }
+
+    function copyRecruitApplyText() {
+      const name = document.getElementById('recruitNameInput').value.trim() || '未記入';
+      const age = document.getElementById('recruitAgeInput').value.trim() || '未記入';
+      const msg =
+`【Pierrona ぴえろな 求人応募・質問】
+・お名前：${name}
+・ご年齢・ご希望：${age}`;
+      copyTextToClipboard(msg);
+      setTimeout(() => {
+        window.open(OFFICIAL_LINE_URL, '_blank', 'noopener,noreferrer');
+      }, 450);
+    }
+
+    function showFeatureModal() {
+      const modal = document.getElementById('featureModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeFeatureModal() {
+      const modal = document.getElementById('featureModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function toggleSideDrawer(open) {
+      const drawer = document.getElementById('sideDrawer');
+      if (open) {
+        drawer.classList.remove('hidden');
+        drawer.classList.add('flex');
+      } else {
+        drawer.classList.add('hidden');
+        drawer.classList.remove('flex');
+      }
+    }
+
+    function copyTextToClipboard(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('✓ 予約メッセージをコピーしました');
+      } catch (e) {
+        showToast('✓ コピーしました');
+      }
+      document.body.removeChild(ta);
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toastBanner');
+      document.getElementById('toastText').textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2400);
+    }
+
+    // =================================================================
+    // イベントデリゲーション（すべてのアイコン・ボタンのタップを確実に処理）
+    // =================================================================
+    document.addEventListener('click', (e) => {
+      const trigger = e.target.closest('[data-action]');
+      if (trigger) {
+        const action = trigger.getAttribute('data-action');
+        const target = trigger.getAttribute('data-target');
+        const castId = trigger.getAttribute('data-cast-id') || null;
+        const filter = trigger.getAttribute('data-filter');
+
+        if (action === 'scroll' && target) {
+          scrollToSection(target);
+        } else if (action === 'modal' && target) {
+          openFeatureModal(target, castId);
+        } else if (action === 'modal-close') {
+          closeFeatureModal();
+        } else if (action === 'drawer-open') {
+          toggleSideDrawer(true);
+        } else if (action === 'drawer-close') {
+          toggleSideDrawer(false);
+        } else if (action === 'drawer-scroll' && target) {
+          toggleSideDrawer(false);
+          scrollToSection(target);
+        } else if (action === 'drawer-modal' && target) {
+          toggleSideDrawer(false);
+          openFeatureModal(target, castId);
+        } else if (action === 'select-cast' && castId) {
+          selectCastAndOpenBooking(castId);
+        } else if (action === 'news-filter' && filter) {
+          renderNewsPosts(filter);
+        } else if (action === 'copy-booking') {
+          copyBookingAndOpenLine();
+        } else if (action === 'copy-recruit') {
+          copyRecruitApplyText();
+        }
+        return;
+      }
+
+      if (e.target && e.target.id === 'featureModal') {
+        closeFeatureModal();
+      } else if (e.target && e.target.id === 'sideDrawer') {
+        toggleSideDrawer(false);
+      }
+    });
+
+    document.addEventListener('DOMContentLoaded', () => {
+      renderTodayTherapistCards();
+      renderNewsPosts('all');
+      loadSpreadsheetData();
+    });
+  </script>
+</body>
+</html>
+```
