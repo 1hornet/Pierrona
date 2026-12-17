@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="ja" class="scroll-smooth">
 <head>
@@ -280,7 +279,7 @@
           <span class="text-white">♣</span>
         </div>
 
-        <!-- リード文（改行位置を厳守・中央揃え・12px〜13px / 行間2.1） -->
+        <!-- リード文 -->
         <div class="text-brand-silver text-[12px] sm:text-[13px] font-normal leading-[2.1] mx-auto space-y-4 text-center">
           <p>
             毎日おつかれさまです！<br>
@@ -300,10 +299,7 @@
     </section>
 
     <!-- =================================================================
-         3. 3×3の9スクエアアイコングリッド（ビジネス最適導線順・すべて同サイズの完全正方形）
-            1段目：① 本日の出勤 / ② 料金 / ③ ぴえろなの世界観
-            2段目：④ オリジナルOP / ⑤ ぴえろな通信 / ⑥ クチコミ
-            3段目：⑦ 初めての方 / ⑧ クーポン / ⑨ ご予約
+         3. 3×3の9スクエアアイコングリッド
          ================================================================= -->
     <main class="px-4 pt-3.5 space-y-8 text-center">
       <section aria-label="クイックメニュー">
@@ -375,7 +371,7 @@
             </span>
           </button>
 
-          <!-- 5. ぴえろな通信（トップページの #news セクションへスクロール） -->
+          <!-- 5. ぴえろな通信 -->
           <button type="button" data-action="scroll" data-target="news" class="square-menu-tile relative flex flex-col items-center justify-center p-2 text-center group">
             <span class="absolute top-2 left-2.5 font-en text-[10px] text-brand-pink pointer-events-none" aria-hidden="true">♥</span>
             <div class="w-11 h-11 rounded-full bg-brand-pinkSoft border border-brand-pink/40 flex items-center justify-center mb-2 group-hover:bg-brand-pink transition-colors pointer-events-none">
@@ -418,7 +414,7 @@
             </span>
           </button>
 
-          <!-- 8. クーポン（金額折り込みなしのシンプル表記） -->
+          <!-- 8. クーポン -->
           <button type="button" data-action="modal" data-target="coupon" class="square-menu-tile relative flex flex-col items-center justify-center p-2 text-center group">
             <span class="absolute top-2 left-2.5 font-en text-[10px] text-brand-pink pointer-events-none" aria-hidden="true">♥</span>
             <div class="w-11 h-11 rounded-full bg-brand-pinkSoft border border-brand-pink/40 flex items-center justify-center mb-2 group-hover:bg-brand-pink transition-colors pointer-events-none">
@@ -433,7 +429,7 @@
             </span>
           </button>
 
-          <!-- 9. ご予約（タップでお電話予約・公式LINE予約の選択モーダルを開く） -->
+          <!-- 9. ご予約 -->
           <button type="button" data-action="modal" data-target="reserveChoice" class="square-menu-tile relative flex flex-col items-center justify-center p-2 text-center group">
             <span class="absolute top-2 left-2.5 font-en text-[10px] text-brand-pink pointer-events-none" aria-hidden="true">♥</span>
             <div class="w-11 h-11 rounded-full bg-brand-pinkSoft border border-brand-pink/40 flex items-center justify-center mb-2 group-hover:bg-brand-pink transition-colors pointer-events-none">
@@ -450,7 +446,7 @@
       </section>
 
       <!-- =================================================================
-           4. ぴえろなの世界観（#concept：トップページの最初にブランド魅力を訴求）
+           4. ぴえろなの世界観（#concept）
            ================================================================= -->
       <section id="concept" class="scroll-mt-24 space-y-3.5 text-center">
         <div>
@@ -516,7 +512,7 @@
         </div>
 
         <div id="todayTherapistList" class="space-y-3.5">
-          <!-- JSで描画（未設定時は「近日公開」カードを表示） -->
+          <!-- JSで描画 -->
         </div>
       </section>
 
@@ -566,7 +562,7 @@
                 </span>
               </div>
 
-              <!-- 150分コース（2行表記：「オリジナルOP 3つ」／「フルコース」） -->
+              <!-- 150分コース -->
               <div class="rounded-2xl bg-brand-surface border border-brand-pinkBorder p-3.5 flex flex-col items-center justify-center">
                 <span class="font-en text-[10px] font-semibold text-brand-muted tracking-widest">LUXURY</span>
                 <p class="font-maru text-sm font-bold text-white mt-0.5">150分コース</p>
@@ -616,7 +612,7 @@
             </div>
           </div>
 
-          <!-- クーポン案内ボタン（金額折り込みなし） -->
+          <!-- クーポン案内ボタン -->
           <button type="button" data-action="modal" data-target="coupon" class="w-full rounded-2xl bg-brand-surface hover:bg-brand-cardHover border border-dashed border-brand-pink/70 p-3 text-center transition-colors group cursor-pointer">
             <p class="text-[10px] font-bold text-brand-pink tracking-widest pointer-events-none">♥ 公式LINE会員登録特典 ♥</p>
             <p class="font-maru text-xs font-bold text-white mt-0.5 group-hover:text-brand-pink transition-colors pointer-events-none">
@@ -636,7 +632,7 @@
       </section>
 
       <!-- =================================================================
-           7. ぴえろな通信（#news：キャンペーン・写メ日記をトップページでそのまま閲覧）
+           7. ぴえろな通信（#news）
            ================================================================= -->
       <section id="news" class="scroll-mt-24 space-y-3.5 text-center">
         <div>
@@ -677,7 +673,7 @@
       </section>
 
       <!-- =================================================================
-           8. 初めての方へ（ご利用の流れ 3STEP）（#guide）
+           8. 初めての方へ（#guide）
            ================================================================= -->
       <section id="guide" class="scroll-mt-24 space-y-3.5 text-center">
         <div>
@@ -762,7 +758,7 @@
     </main>
 
     <!-- =================================================================
-         10. 下部固定アクションバー（お電話予約 / 公式LINE予約 の2本立て）
+         10. 下部固定アクションバー
          ================================================================= -->
     <nav aria-label="下部固定ナビゲーション" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[480px] z-40 bg-brand-black/95 backdrop-blur-md border-t border-brand-pinkBorder px-3 py-2 shadow-2xl">
       <div class="grid grid-cols-2 gap-2.5">
@@ -802,7 +798,7 @@
     </div>
 
     <!-- =================================================================
-         12. 右上「MENU」スライドドロワー（3×3アイコンと同じ順番で統一）
+         12. 右上「MENU」スライドドロワー
          ================================================================= -->
     <div id="sideDrawer" class="fixed inset-0 z-50 hidden justify-end bg-black/85 backdrop-blur-xs">
       <div class="bg-brand-black w-72 h-full border-l border-brand-pinkBorder shadow-2xl p-5 flex flex-col justify-between overflow-y-auto text-center">
@@ -884,14 +880,39 @@
 
     // =================================================================
     // 【Googleスプレッドシート自動連携設定】
-    // 後日、Googleスプレッドシートで「ウェブに公開（CSV）」したURLを
-    // 下記の '' の中に貼るだけで、HTMLを触らず自動反映されます。
     // =================================================================
-    const SHEET_CSV_URLS = {
-      therapists: '', // 例: 'https://docs.google.com/spreadsheets/d/e/xxxx/pub?gid=0&single=true&output=csv'
-      news: '',       // 例: 'https://docs.google.com/spreadsheets/d/e/xxxx/pub?gid=1111&single=true&output=csv'
-      reviews: ''     // 例: 'https://docs.google.com/spreadsheets/d/e/xxxx/pub?gid=2222&single=true&output=csv'
-    };
+    const SHEET_ID = '18wujKyXUFuLOBXnVy15ZEDpMOiLh9ZF_Zrs1WMz6g9o';
+
+    async function fetchGoogleSheet(sheetName) {
+      const url = `https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?tqx=out:json&sheet=${encodeURIComponent(sheetName)}`;
+      const res = await fetch(url, { cache: 'no-store' });
+      const text = await res.text();
+      const match = text.match(/google\.visualization\.Query\.setResponse\(([\s\S]*)\);/);
+      if (!match) return [];
+      const data = JSON.parse(match[1]);
+      const cols = data.table.cols.map(c => (c.label || '').trim());
+      return data.table.rows.map(row => {
+        const obj = {};
+        cols.forEach((col, i) => {
+          const cell = row.c[i];
+          obj[col] = cell ? (cell.f !== undefined ? String(cell.f) : String(cell.v ?? '')) : '';
+        });
+        return obj;
+      });
+    }
+
+    function isPublicRow(r) {
+      const status = (r['公開/非公開'] || '').trim();
+      return status === '公開';
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
 
     // =================================================================
     // 初期データ（スプレッドシート未接続時は「近日公開」状態で表示）
@@ -937,148 +958,69 @@
       note: ''
     };
 
-    // =================================================================
-    // CSVパーサー（Googleスプレッドシート公開CSV読み込み用）
-    // =================================================================
-    function parseCSV(text) {
-      const rows = [];
-      let row = [];
-      let val = '';
-      let inQuotes = false;
-      for (let i = 0; i < text.length; i++) {
-        const ch = text[i];
-        const next = text[i + 1];
-        if (inQuotes) {
-          if (ch === '"' && next === '"') {
-            val += '"';
-            i++;
-          } else if (ch === '"') {
-            inQuotes = false;
-          } else {
-            val += ch;
-          }
-        } else {
-          if (ch === '"') {
-            inQuotes = true;
-          } else if (ch === ',') {
-            row.push(val.trim());
-            val = '';
-          } else if (ch === '\r' && next === '\n') {
-            row.push(val.trim());
-            rows.push(row);
-            row = [];
-            val = '';
-            i++;
-          } else if (ch === '\n' || ch === '\r') {
-            row.push(val.trim());
-            rows.push(row);
-            row = [];
-            val = '';
-          } else {
-            val += ch;
-          }
-        }
-      }
-      if (val.length > 0 || row.length > 0) {
-        row.push(val.trim());
-        rows.push(row);
-      }
-      if (rows.length < 2) return [];
-      const headers = rows[0].map(h => h.replace(/^\uFEFF/, '').trim());
-      return rows.slice(1)
-        .filter(r => r.some(cell => cell !== ''))
-        .map(r => {
-          const obj = {};
-          headers.forEach((h, idx) => {
-            obj[h] = r[idx] !== undefined ? r[idx] : '';
-          });
-          return obj;
-        });
-    }
-
-    function splitOptionCell(cellText) {
-      if (!cellText) return null;
-      const parts = cellText.split(/[｜|]/);
-      return {
-        title: (parts[0] || '').trim(),
-        desc: (parts[1] || '').trim()
-      };
-    }
-
     async function loadSpreadsheetData() {
       try {
-        if (SHEET_CSV_URLS.therapists) {
-          const res = await fetch(SHEET_CSV_URLS.therapists, { cache: 'no-store' });
-          if (res.ok) {
-            const items = parseCSV(await res.text());
-            if (items.length > 0) {
-              therapists = items.map((r, idx) => {
-                const suit = r.suit || '♥';
-                const opts = [splitOptionCell(r.op1), splitOptionCell(r.op2), splitOptionCell(r.op3)].filter(Boolean);
-                return {
-                  id: r.id || `cast-${idx + 1}`,
-                  name: r.name || 'セラピスト',
-                  suit: suit,
-                  suitColor: (suit === '♥' || suit === '♦') ? 'text-brand-pink' : 'text-white',
-                  age: r.age || '20代',
-                  height: r.height || '',
-                  sizes: r.sizes || '',
-                  shift: r.shift || 'お問い合わせください',
-                  catchphrase: r.catchphrase || '',
-                  bio: r.bio || '',
-                  options: opts
-                };
-              });
-              renderTodayTherapistCards();
-            }
-          }
+        // 1. セラピスト
+        const tRows = (await fetchGoogleSheet('セラピスト')).filter(r => r['名前'] && isPublicRow(r));
+        if (tRows.length > 0) {
+          therapists = tRows.map((r, idx) => ({
+            id: `cast-${idx + 1}`,
+            name: r['名前'] || '',
+            suit: idx % 2 === 0 ? '♥' : '♦',
+            suitColor: 'text-brand-pink',
+            age: r['年齢'] || '',
+            height: r['身長'] || '',
+            sizes: r['スリーサイズ'] || '',
+            shift: '出勤中',
+            catchphrase: '',
+            bio: r['こんな女の子'] || '',
+            photoUrl: r['写真'] || '',
+            options: []
+          }));
+          renderTodayTherapistCards();
         }
 
-        if (SHEET_CSV_URLS.news) {
-          const res = await fetch(SHEET_CSV_URLS.news, { cache: 'no-store' });
-          if (res.ok) {
-            const items = parseCSV(await res.text());
-            if (items.length > 0) {
-              newsPosts = items.map((r, idx) => {
-                const cat = (r.category || '').toLowerCase() === 'diary' ? 'diary' : 'campaign';
-                return {
-                  id: `sheet-news-${idx + 1}`,
-                  category: cat,
-                  badge: cat === 'diary' ? '写メ日記' : 'キャンペーン',
-                  date: r.date || '',
-                  author: r.author || 'Pierrona 公式',
-                  title: r.title || '',
-                  body: r.body || '',
-                  photoUrl: r.photoUrl || '',
-                  photoLabel: cat === 'diary' ? 'PHOTO DIARY' : 'CAMPAIGN'
-                };
-              });
-              renderNewsPosts(currentNewsFilter);
-            }
-          }
+        // 2. ぴえろな通信
+        const nRows = (await fetchGoogleSheet('ぴえろな通信')).filter(r => r['タイトル'] && isPublicRow(r));
+        if (nRows.length > 0) {
+          newsPosts = nRows.map((r, idx) => ({
+            id: `sheet-news-${idx + 1}`,
+            category: 'campaign',
+            badge: 'お知らせ',
+            date: r['日付'] || '',
+            author: 'Pierrona 公式',
+            title: r['タイトル'] || '',
+            body: r['本文'] || '',
+            photoUrl: '',
+            photoLabel: 'PIERRONA'
+          }));
+          renderNewsPosts(currentNewsFilter);
         }
 
-        if (SHEET_CSV_URLS.reviews) {
-          const res = await fetch(SHEET_CSV_URLS.reviews, { cache: 'no-store' });
-          if (res.ok) {
-            const items = parseCSV(await res.text());
-            if (items.length > 0) {
-              customerReviews = items.map(r => ({
-                guest: r.guest || '',
-                course: r.course || '',
-                therapist: r.therapist || '',
-                area: r.area || '',
-                comment: r.comment || ''
-              }));
-            }
-          }
+        // 3. 口コミ
+        const rRows = (await fetchGoogleSheet('口コミ')).filter(r => r['コメント'] && isPublicRow(r));
+        if (rRows.length > 0) {
+          customerReviews = rRows.map(r => ({
+            guest: r['ニックネーム'] || '',
+            course: r['日付'] || '',
+            therapist: '★'.repeat(Number(r['評価']) || 5),
+            area: '',
+            comment: r['コメント'] || ''
+          }));
         }
       } catch (err) {
-        // スプレッドシート未接続・通信エラー時はデフォルトの「近日公開」表示を維持
+        console.error('スプレッドシート読み込みエラー:', err);
       }
     }
 
     function buildCastAvatarSVG(cast) {
+      if (cast.photoUrl) {
+        return `
+          <div class="w-24 h-24 rounded-full bg-brand-pinkSoft border border-brand-pinkBorder flex items-center justify-center mx-auto overflow-hidden shrink-0">
+            <img src="${escapeHtml(cast.photoUrl)}" alt="${escapeHtml(cast.name)}" class="w-full h-full object-cover" onerror="this.style.display='none'">
+          </div>
+        `;
+      }
       const accent = cast.suit === '♥' || cast.suit === '♦' ? '#FF1E8E' : '#FFFFFF';
       return `
         <div class="w-16 h-16 rounded-full bg-brand-pinkSoft border border-brand-pinkBorder flex items-center justify-center mx-auto overflow-hidden shrink-0">
@@ -1139,40 +1081,40 @@
 
           <div class="flex flex-col items-center">
             <span class="px-3 py-0.5 rounded-full bg-brand-pinkSoft text-brand-pink border border-brand-pink/40 text-[10.5px] font-bold mb-2.5">
-              本日出勤 ${c.shift}
+              本日出勤 ${escapeHtml(c.shift)}
             </span>
 
             ${buildCastAvatarSVG(c)}
 
             <h3 class="font-maru text-base font-bold text-white mt-2.5">
-              ${c.name} <span class="text-xs font-sans font-normal text-brand-muted">（${c.age}歳${c.height ? ' / ' + c.height : ''}）</span>
+              ${escapeHtml(c.name)} <span class="text-xs font-sans font-normal text-brand-muted">（${escapeHtml(c.age)}歳${c.height ? ' / ' + escapeHtml(c.height) : ''}）</span>
             </h3>
-            ${c.sizes ? `<p class="text-[10.5px] text-brand-muted mt-0.5">${c.sizes}</p>` : ''}
+            ${c.sizes ? `<p class="text-[10.5px] text-brand-muted mt-0.5">${escapeHtml(c.sizes)}</p>` : ''}
 
             ${c.catchphrase ? `
               <p class="mt-2 px-3 py-0.5 rounded-full bg-brand-surface border border-brand-pinkBorder text-[11px] font-bold text-brand-pink">
-                「${c.catchphrase}」
+                「${escapeHtml(c.catchphrase)}」
               </p>
             ` : ''}
 
-            ${c.bio ? `<p class="text-[11.5px] text-brand-silver leading-relaxed mt-2.5">${c.bio}</p>` : ''}
+            ${c.bio ? `<p class="text-[11.5px] text-brand-silver leading-relaxed mt-2.5 whitespace-pre-wrap">${escapeHtml(c.bio)}</p>` : ''}
           </div>
 
           ${c.options && c.options.length > 0 ? `
             <div class="rounded-2xl bg-brand-surface border border-brand-pinkBorder p-3.5 text-center space-y-2">
               <p class="font-maru text-xs font-bold text-brand-pink">
-                ♥ ${c.name}のオリジナルOP ♥
+                ♥ ${escapeHtml(c.name)}のオリジナルOP ♥
               </p>
               <div class="flex flex-wrap items-center justify-center gap-1.5">
                 ${c.options.map((opt, idx) => `
                   <span class="inline-block px-3 py-1 rounded-full bg-brand-black border border-brand-pink/50 text-[11px] font-bold text-white">
-                    ${idx + 1}. ${opt.title}
+                    ${idx + 1}. ${escapeHtml(opt.title)}
                   </span>
                 `).join('')}
               </div>
               <div class="space-y-1 pt-1">
                 ${c.options.map((opt, idx) => opt.desc ? `
-                  <p class="text-[10px] text-brand-muted">${idx + 1}. ${opt.desc}</p>
+                  <p class="text-[10px] text-brand-muted">${idx + 1}. ${escapeHtml(opt.desc)}</p>
                 ` : '').join('')}
               </div>
             </div>
@@ -1219,24 +1161,24 @@
         <article class="rounded-2xl bg-brand-surface border border-brand-pinkBorder p-3.5 space-y-2 text-center">
           <div class="flex items-center justify-center gap-2 text-[10px]">
             <span class="px-2.5 py-0.5 rounded-full ${post.category === 'campaign' ? 'bg-brand-pink text-white' : 'bg-brand-pinkSoft border border-brand-pink/50 text-brand-pink'} font-bold">
-              ${post.badge}
+              ${escapeHtml(post.badge)}
             </span>
-            <span class="text-brand-muted font-en">${post.date}</span>
-            <span class="text-white font-bold">${post.author}</span>
+            <span class="text-brand-muted font-en">${escapeHtml(post.date)}</span>
+            <span class="text-white font-bold">${escapeHtml(post.author)}</span>
           </div>
 
           <h3 class="font-maru text-xs font-bold text-white leading-relaxed pt-0.5">
-            ${post.title}
+            ${escapeHtml(post.title)}
           </h3>
 
           ${post.photoUrl ? `
             <div class="rounded-xl overflow-hidden border border-brand-pinkBorder/60 bg-brand-black">
-              <img src="${post.photoUrl}" alt="${post.title}" class="w-full max-h-60 object-cover mx-auto" onerror="this.parentElement.style.display='none'">
+              <img src="${escapeHtml(post.photoUrl)}" alt="${escapeHtml(post.title)}" class="w-full max-h-60 object-cover mx-auto" onerror="this.parentElement.style.display='none'">
             </div>
           ` : ''}
 
-          <p class="text-[11px] text-brand-silver leading-relaxed">
-            ${post.body}
+          <p class="text-[11px] text-brand-silver leading-relaxed whitespace-pre-wrap">
+            ${escapeHtml(post.body)}
           </p>
         </article>
       `).join('');
@@ -1264,7 +1206,7 @@
           <div class="space-y-3.5 text-center">
             <p class="text-xs text-brand-silver leading-relaxed">
               ご希望のご予約方法をお選びください。<br>
-              ${cast ? `<span class="inline-block mt-1 px-3 py-0.5 rounded-full bg-brand-pinkSoft border border-brand-pink/40 text-brand-pink font-bold">♥ ご選択中のセラピスト：${cast.name}（${cast.age}歳）</span>` : ''}
+              ${cast ? `<span class="inline-block mt-1 px-3 py-0.5 rounded-full bg-brand-pinkSoft border border-brand-pink/40 text-brand-pink font-bold">♥ ご選択中のセラピスト：${escapeHtml(cast.name)}（${escapeHtml(cast.age)}歳）</span>` : ''}
             </p>
 
             <div class="space-y-2.5">
@@ -1351,14 +1293,13 @@
                 ${customerReviews.map(rev => `
                   <div class="rounded-2xl bg-brand-surface border border-brand-pinkBorder p-3.5 space-y-1.5">
                     <div class="flex items-center justify-center gap-2 text-[10.5px]">
-                      <span class="text-brand-pink tracking-widest font-bold">★★★★★</span>
-                      <span class="px-2 py-0.5 rounded-full bg-brand-black border border-brand-pinkBorder text-white font-bold">${rev.therapist}</span>
+                      <span class="text-brand-pink tracking-widest font-bold">${escapeHtml(rev.therapist)}</span>
                     </div>
                     <p class="text-[10px] text-brand-muted">
-                      ${rev.guest} ／ ${rev.course} ／ ${rev.area}
+                      ${escapeHtml(rev.guest)} ${rev.course ? '／ ' + escapeHtml(rev.course) : ''}
                     </p>
-                    <p class="text-[11.5px] text-brand-silver leading-relaxed pt-1">
-                      「${rev.comment}」
+                    <p class="text-[11.5px] text-brand-silver leading-relaxed pt-1 whitespace-pre-wrap">
+                      「${escapeHtml(rev.comment)}」
                     </p>
                   </div>
                 `).join('')}
@@ -1374,7 +1315,7 @@
           <div class="space-y-3 text-center">
             <p class="text-xs text-brand-silver leading-relaxed">
               お電話でのご予約・お問い合わせは下記番号までお気軽におかけください。<br>
-              ${cast ? `<span class="inline-block mt-1 px-3 py-0.5 rounded-full bg-brand-pinkSoft border border-brand-pink/40 text-brand-pink font-bold">♥ ご希望セラピスト：${cast.name}（${cast.age}歳）</span>` : ''}
+              ${cast ? `<span class="inline-block mt-1 px-3 py-0.5 rounded-full bg-brand-pinkSoft border border-brand-pink/40 text-brand-pink font-bold">♥ ご希望セラピスト：${escapeHtml(cast.name)}（${escapeHtml(cast.age)}歳）</span>` : ''}
             </p>
             <div class="rounded-2xl bg-brand-surface border border-brand-pinkBorder p-4 space-y-2">
               <p class="text-[10.5px] font-bold text-brand-pink">受付時間：12:00〜翌3:00</p>
@@ -1397,12 +1338,9 @@
           ? `<div class="space-y-2.5 text-center">
               ${therapists.map(c => `
                 <div class="rounded-2xl bg-brand-surface border border-brand-pinkBorder p-3.5">
-                  <p class="font-maru text-xs font-bold text-brand-pink mb-1.5">${c.suit} ${c.name}（${c.age}歳）のオリジナルOP</p>
-                  <ul class="text-[11px] text-white space-y-1.5">
-                    ${c.options.map((opt, idx) => `<li><strong>${idx + 1}. ${opt.title}</strong>${opt.desc ? `<br><span class="text-[10px] text-brand-muted">${opt.desc}</span>` : ''}</li>`).join('')}
-                  </ul>
+                  <p class="font-maru text-xs font-bold text-brand-pink mb-1.5">${c.suit} ${escapeHtml(c.name)}（${escapeHtml(c.age)}歳）のオリジナルOP</p>
                   <button type="button" data-action="select-cast" data-cast-id="${c.id}" class="mt-3 inline-block rounded-full bg-brand-pink text-white text-[10.5px] font-bold px-4 py-2 cursor-pointer">
-                    ${c.name}で予約する ›
+                    ${escapeHtml(c.name)}で予約する ›
                   </button>
                 </div>
               `).join('')}
@@ -1615,7 +1553,7 @@
               <label for="modalCastSelect" class="block text-[11px] font-bold text-brand-pink mb-1">♥ ご希望セラピスト</label>
               <select id="modalCastSelect" onchange="updateBookingPreview()" class="w-full rounded-full bg-brand-black border border-brand-pinkBorder text-white px-3 py-2 text-xs text-center">
                 <option value="free">指名なし（フリー）</option>
-                ${therapists.map(c => `<option value="${c.id}">${c.suit} ${c.name}（${c.age}歳）</option>`).join('')}
+                ${therapists.map(c => `<option value="${c.id}">${c.suit} ${escapeHtml(c.name)}（${escapeHtml(c.age)}歳）</option>`).join('')}
               </select>
             </div>
 
@@ -1821,9 +1759,6 @@
       }, 2400);
     }
 
-    // =================================================================
-    // イベントデリゲーション（すべてのアイコン・ボタンのタップを確実に処理）
-    // =================================================================
     document.addEventListener('click', (e) => {
       const trigger = e.target.closest('[data-action]');
       if (trigger) {
@@ -1875,4 +1810,3 @@
   </script>
 </body>
 </html>
-
