@@ -440,7 +440,7 @@
 
         <div class="bg-brand-card rounded-[22px] border border-brand-pinkBorder shadow-pinkGlow p-4 sm:p-5 space-y-3.5 text-center">
           <div id="newsFilterBar" class="grid grid-cols-3 gap-1.5 bg-brand-black p-1 rounded-full border border-brand-pinkBorder">
-            <button type="button" data-action="news-filter" data-filter="all" class="news-tab-btn rounded-full py-1.5 text-[11px] font-maru font-bold bg-brand-pink text-white transition-colors cursor-pointer">すべて</button>
+            <button type="button" data-action="news-filter" data-filter="info" class="news-tab-btn rounded-full py-1.5 text-[11px] font-maru font-bold bg-brand-pink text-white transition-colors cursor-pointer">お知らせ</button>
             <button type="button" data-action="news-filter" data-filter="campaign" class="news-tab-btn rounded-full py-1.5 text-[11px] font-maru font-bold text-brand-silver hover:text-white transition-colors cursor-pointer">キャンペーン</button>
             <button type="button" data-action="news-filter" data-filter="diary" class="news-tab-btn rounded-full py-1.5 text-[11px] font-maru font-bold text-brand-silver hover:text-white transition-colors cursor-pointer">写メ日記</button>
           </div>
@@ -629,7 +629,7 @@
     let newsPosts = [
       {
         id: 'post-open',
-        category: 'campaign',
+        category: 'info',
         badge: 'お知らせ',
         date: 'COMING SOON',
         author: 'Pierrona 公式',
@@ -640,7 +640,7 @@
       }
     ];
     let customerReviews = [];
-    let currentNewsFilter = 'all';
+    let currentNewsFilter = 'info';
 
     const COURSES = [
       { id: '90', label: '90分コース（19,000円／オリジナルOP 1つ・人気No.1）', name: '90分コース', price: 19000, opCount: 'オリジナルOP 1つ' },
@@ -690,7 +690,7 @@
         if (nRows.length > 0) {
           newsPosts = nRows.map((r, idx) => {
             const rawCat = (r['カテゴリ'] || '').trim();
-            let category = 'campaign';
+            let category = 'info';
             let badge = 'お知らせ';
             if (rawCat.includes('写メ') || rawCat.includes('日記')) {
               category = 'diary';
@@ -821,7 +821,7 @@
       `).join('');
     }
 
-    function renderNewsPosts(filter = 'all') {
+    function renderNewsPosts(filter = 'info') {
       currentNewsFilter = filter;
       const listEl = document.getElementById('newsPostList');
       if (!listEl) return;
@@ -836,7 +836,7 @@
         }
       });
 
-      const filtered = filter === 'all' ? newsPosts : newsPosts.filter(p => p.category === filter);
+      const filtered = newsPosts.filter(p => p.category === filter);
 
       if (filtered.length === 0) {
         listEl.innerHTML = `
@@ -849,22 +849,27 @@
         return;
       }
 
-      listEl.innerHTML = filtered.map(post => `
-        <article class="rounded-2xl bg-brand-surface border border-brand-pinkBorder p-3.5 space-y-2 text-center">
-          <div class="flex items-center justify-center gap-2 text-[10px]">
-            <span class="px-2.5 py-0.5 rounded-full ${post.category === 'campaign' ? 'bg-brand-pink text-white' : 'bg-brand-pinkSoft border border-brand-pink/50 text-brand-pink'} font-bold">${escapeHtml(post.badge)}</span>
-            <span class="text-brand-muted font-en">${escapeHtml(post.date)}</span>
-            <span class="text-white font-bold">${escapeHtml(post.author)}</span>
-          </div>
-          <h3 class="font-maru text-xs font-bold text-white leading-relaxed pt-0.5">${escapeHtml(post.title)}</h3>
-          ${post.photoUrl ? `
-            <div class="rounded-xl overflow-hidden border border-brand-pinkBorder/60 bg-brand-black">
-              <img src="${escapeHtml(post.photoUrl)}" alt="${escapeHtml(post.title)}" class="w-full max-h-60 object-cover mx-auto" onerror="this.parentElement.style.display='none'">
+      listEl.innerHTML = filtered.map(post => {
+        const badgeClass = post.category === 'campaign'
+          ? 'bg-brand-pink text-white'
+          : 'bg-brand-pinkSoft border border-brand-pink/50 text-brand-pink';
+        return `
+          <article class="rounded-2xl bg-brand-surface border border-brand-pinkBorder p-3.5 space-y-2 text-center">
+            <div class="flex items-center justify-center gap-2 text-[10px]">
+              <span class="px-2.5 py-0.5 rounded-full ${badgeClass} font-bold">${escapeHtml(post.badge)}</span>
+              <span class="text-brand-muted font-en">${escapeHtml(post.date)}</span>
+              <span class="text-white font-bold">${escapeHtml(post.author)}</span>
             </div>
-          ` : ''}
-          <p class="text-[11px] text-brand-silver leading-relaxed whitespace-pre-wrap">${escapeHtml(post.body)}</p>
-        </article>
-      `).join('');
+            <h3 class="font-maru text-xs font-bold text-white leading-relaxed pt-0.5">${escapeHtml(post.title)}</h3>
+            ${post.photoUrl ? `
+              <div class="rounded-xl overflow-hidden border border-brand-pinkBorder/60 bg-brand-black">
+                <img src="${escapeHtml(post.photoUrl)}" alt="${escapeHtml(post.title)}" class="w-full max-h-60 object-cover mx-auto" onerror="this.parentElement.style.display='none'">
+              </div>
+            ` : ''}
+            <p class="text-[11px] text-brand-silver leading-relaxed whitespace-pre-wrap">${escapeHtml(post.body)}</p>
+          </article>
+        `;
+      }).join('');
     }
 
     function scrollToSection(sectionId) {
@@ -1370,7 +1375,7 @@
 
     document.addEventListener('DOMContentLoaded', () => {
       renderTodayTherapistCards();
-      renderNewsPosts('all');
+      renderNewsPosts('info');
       loadSpreadsheetData();
     });
   </script>
