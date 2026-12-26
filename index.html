@@ -732,8 +732,8 @@
     function buildCastAvatarSVG(cast) {
       if (cast.photoUrl) {
         return `
-          <div class="w-24 h-24 rounded-full bg-brand-pinkSoft border border-brand-pinkBorder flex items-center justify-center mx-auto overflow-hidden shrink-0">
-            <img src="${escapeHtml(cast.photoUrl)}" alt="${escapeHtml(cast.name)}" class="w-full h-full object-cover" onerror="this.style.display='none'">
+          <div class="w-full max-w-[260px] rounded-2xl bg-brand-black border border-brand-pinkBorder flex items-center justify-center mx-auto overflow-hidden shrink-0 shadow-pinkGlow">
+            <img src="${escapeHtml(cast.photoUrl)}" alt="${escapeHtml(cast.name)}" class="w-full h-auto block object-cover" onerror="this.style.display='none'">
           </div>
         `;
       }
